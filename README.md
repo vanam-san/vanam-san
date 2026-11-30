@@ -22,9 +22,9 @@ Work in Progress
 
 #### 🔨 My recent Pull Requests
 
+- [Add generated documentation and clarify release log](https://github.com/jarmos-san/agents.md/pull/1) on [jarmos-san/agents.md](https://github.com/jarmos-san/agents.md) (today)
 - [Improve search discovery for the Astro portfolio template](https://github.com/vanam-san/vanam-erudite/pull/46) on [vanam-san/vanam-erudite](https://github.com/vanam-san/vanam-erudite) (2 days ago)
 - [Redesign the site and prepare v2.4.0](https://github.com/vanam-san/vanam-erudite/pull/45) on [vanam-san/vanam-erudite](https://github.com/vanam-san/vanam-erudite) (3 days ago)
-- [Refresh the resume and brag document template](https://github.com/vanam-san/resume-bragdoc-template/pull/11) on [vanam-san/resume-bragdoc-template](https://github.com/vanam-san/resume-bragdoc-template) (1 week ago)
 
 #### 📜 My recent blog posts
 
