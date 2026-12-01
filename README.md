@@ -6,10 +6,10 @@ Work in Progress
 
 #### 👷 Check out what I'm currently working on
 
-- [vanam-san/vanam-erudite](https://github.com/vanam-san/vanam-erudite) - A customized blogging theme based on astro-erudite v2.0. (2 days ago)
-- [vanam-san/fittrack](https://github.com/vanam-san/fittrack) - Desktop fitness tracker app build on wails, go, vue. (5 days ago)
-- [vanam-san/wails-template-vue-tailwind](https://github.com/vanam-san/wails-template-vue-tailwind) - Wails template based on Vue, Tailwind, Shade UI (6 days ago)
-- [vanam-san/resume-bragdoc-template](https://github.com/vanam-san/resume-bragdoc-template) - A Resume and Bragdoc template built using Typst (6 days ago)
+- [vanam-san/vanam-erudite](https://github.com/vanam-san/vanam-erudite) - A customized blogging theme based on astro-erudite v2.0. (3 days ago)
+- [vanam-san/fittrack](https://github.com/vanam-san/fittrack) - Desktop fitness tracker app build on wails, go, vue. (6 days ago)
+- [vanam-san/wails-template-vue-tailwind](https://github.com/vanam-san/wails-template-vue-tailwind) - Wails template based on Vue, Tailwind, Shade UI (1 week ago)
+- [vanam-san/resume-bragdoc-template](https://github.com/vanam-san/resume-bragdoc-template) - A Resume and Bragdoc template built using Typst (1 week ago)
 
 #### 🌱 My latest projects
 
@@ -22,9 +22,9 @@ Work in Progress
 
 #### 🔨 My recent Pull Requests
 
-- [Add generated documentation and clarify release log](https://github.com/jarmos-san/agents.md/pull/1) on [jarmos-san/agents.md](https://github.com/jarmos-san/agents.md) (today)
-- [Improve search discovery for the Astro portfolio template](https://github.com/vanam-san/vanam-erudite/pull/46) on [vanam-san/vanam-erudite](https://github.com/vanam-san/vanam-erudite) (2 days ago)
-- [Redesign the site and prepare v2.4.0](https://github.com/vanam-san/vanam-erudite/pull/45) on [vanam-san/vanam-erudite](https://github.com/vanam-san/vanam-erudite) (3 days ago)
+- [Add generated documentation and clarify release log](https://github.com/jarmos-san/agents.md/pull/1) on [jarmos-san/agents.md](https://github.com/jarmos-san/agents.md) (1 day ago)
+- [Improve search discovery for the Astro portfolio template](https://github.com/vanam-san/vanam-erudite/pull/46) on [vanam-san/vanam-erudite](https://github.com/vanam-san/vanam-erudite) (3 days ago)
+- [Redesign the site and prepare v2.4.0](https://github.com/vanam-san/vanam-erudite/pull/45) on [vanam-san/vanam-erudite](https://github.com/vanam-san/vanam-erudite) (4 days ago)
 
 #### 📜 My recent blog posts
 
