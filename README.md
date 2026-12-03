@@ -6,10 +6,10 @@ Work in Progress
 
 #### 👷 Check out what I'm currently working on
 
-- [vanam-san/vanam-erudite](https://github.com/vanam-san/vanam-erudite) - A customized blogging theme based on astro-erudite v2.0. (4 days ago)
+- [jarmos-san/agents.md](https://github.com/jarmos-san/agents.md) - A generalised AGENTS.md file to be used by coding agents (e.g. OpenCode, Claude Code, Codex, etc) for general software development practices augmented by LLM agents. (1 day ago)
+- [vanam-san/vanam-erudite](https://github.com/vanam-san/vanam-erudite) - A customized blogging theme based on astro-erudite v2.0. (5 days ago)
 - [vanam-san/fittrack](https://github.com/vanam-san/fittrack) - Desktop fitness tracker app build on wails, go, vue. (1 week ago)
 - [vanam-san/wails-template-vue-tailwind](https://github.com/vanam-san/wails-template-vue-tailwind) - Wails template based on Vue, Tailwind, Shade UI (1 week ago)
-- [vanam-san/resume-bragdoc-template](https://github.com/vanam-san/resume-bragdoc-template) - A Resume and Bragdoc template built using Typst (1 week ago)
 
 #### 🌱 My latest projects
 
@@ -22,9 +22,9 @@ Work in Progress
 
 #### 🔨 My recent Pull Requests
 
-- [Add generated documentation and clarify release log](https://github.com/jarmos-san/agents.md/pull/1) on [jarmos-san/agents.md](https://github.com/jarmos-san/agents.md) (2 days ago)
-- [Improve search discovery for the Astro portfolio template](https://github.com/vanam-san/vanam-erudite/pull/46) on [vanam-san/vanam-erudite](https://github.com/vanam-san/vanam-erudite) (4 days ago)
-- [Redesign the site and prepare v2.4.0](https://github.com/vanam-san/vanam-erudite/pull/45) on [vanam-san/vanam-erudite](https://github.com/vanam-san/vanam-erudite) (5 days ago)
+- [Add generated documentation and clarify release log](https://github.com/jarmos-san/agents.md/pull/1) on [jarmos-san/agents.md](https://github.com/jarmos-san/agents.md) (3 days ago)
+- [Improve search discovery for the Astro portfolio template](https://github.com/vanam-san/vanam-erudite/pull/46) on [vanam-san/vanam-erudite](https://github.com/vanam-san/vanam-erudite) (5 days ago)
+- [Redesign the site and prepare v2.4.0](https://github.com/vanam-san/vanam-erudite/pull/45) on [vanam-san/vanam-erudite](https://github.com/vanam-san/vanam-erudite) (6 days ago)
 
 #### 📜 My recent blog posts
 
