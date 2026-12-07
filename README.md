@@ -6,10 +6,10 @@ Work in Progress
 
 #### 👷 Check out what I'm currently working on
 
-- [vanam-san/fittrack](https://github.com/vanam-san/fittrack) - Desktop fitness tracker app build on wails, go, vue. (2 days ago)
-- [vanam-san/wails-template-vue-tailwind](https://github.com/vanam-san/wails-template-vue-tailwind) - Wails template based on Vue, Tailwind, Shade UI (2 days ago)
-- [vanam-san/resume-bragdoc-template](https://github.com/vanam-san/resume-bragdoc-template) - A Resume and Bragdoc template built using Typst (2 days ago)
-- [jarmos-san/agents.md](https://github.com/jarmos-san/agents.md) - A generalised AGENTS.md file to be used by coding agents (e.g. OpenCode, Claude Code, Codex, etc) for general software development practices augmented by LLM agents. (4 days ago)
+- [vanam-san/fittrack](https://github.com/vanam-san/fittrack) - Desktop fitness tracker app build on wails, go, vue. (3 days ago)
+- [vanam-san/wails-template-vue-tailwind](https://github.com/vanam-san/wails-template-vue-tailwind) - Wails template based on Vue, Tailwind, Shade UI (3 days ago)
+- [vanam-san/resume-bragdoc-template](https://github.com/vanam-san/resume-bragdoc-template) - A Resume and Bragdoc template built using Typst (3 days ago)
+- [jarmos-san/agents.md](https://github.com/jarmos-san/agents.md) - A generalised AGENTS.md file to be used by coding agents (e.g. OpenCode, Claude Code, Codex, etc) for general software development practices augmented by LLM agents. (5 days ago)
 
 #### 🌱 My latest projects
 
@@ -22,9 +22,9 @@ Work in Progress
 
 #### 🔨 My recent Pull Requests
 
-- [docs: add generated repository documentation and v1.5.1 notes](https://github.com/vanam-san/fittrack/pull/2) on [vanam-san/fittrack](https://github.com/vanam-san/fittrack) (2 days ago)
-- [chore(release): prepare v1.2.1](https://github.com/vanam-san/wails-template-vue-tailwind/pull/1) on [vanam-san/wails-template-vue-tailwind](https://github.com/vanam-san/wails-template-vue-tailwind) (2 days ago)
-- [docs: add project instructions and repository documentation](https://github.com/vanam-san/resume-bragdoc-template/pull/12) on [vanam-san/resume-bragdoc-template](https://github.com/vanam-san/resume-bragdoc-template) (2 days ago)
+- [docs: add generated repository documentation and v1.5.1 notes](https://github.com/vanam-san/fittrack/pull/2) on [vanam-san/fittrack](https://github.com/vanam-san/fittrack) (3 days ago)
+- [chore(release): prepare v1.2.1](https://github.com/vanam-san/wails-template-vue-tailwind/pull/1) on [vanam-san/wails-template-vue-tailwind](https://github.com/vanam-san/wails-template-vue-tailwind) (3 days ago)
+- [docs: add project instructions and repository documentation](https://github.com/vanam-san/resume-bragdoc-template/pull/12) on [vanam-san/resume-bragdoc-template](https://github.com/vanam-san/resume-bragdoc-template) (3 days ago)
 
 #### 📜 My recent blog posts
 
