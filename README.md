@@ -28,14 +28,16 @@ Away from production, I experiment with self-hosting and build tools I want to u
 ![Linux](https://img.shields.io/badge/Linux-090e17?style=flat-square&logo=linux&logoColor=6ee7b7)
 ![Typst](https://img.shields.io/badge/Typst-090e17?style=flat-square&logo=typst&logoColor=6ee7b7)
 
+
 - [vanam-san/fittrack](https://github.com/vanam-san/fittrack) — Desktop fitness tracker app build on wails, go, vue.
 - [vanam-san/wails-template-vue-tailwind](https://github.com/vanam-san/wails-template-vue-tailwind) — Wails template based on Vue, Tailwind, Shade UI
-- [vanam-san/cloudlab](https://github.com/vanam-san/cloudlab) — Docker-based self-hosting lab that lets you deploy independent services.
+- [vanam-san/cloudlab](https://github.com/vanam-san/cloudlab) — Docker-based self-hosting lab that lets you deploy independent services. 
 - [vanam-san/resume-bragdoc-template](https://github.com/vanam-san/resume-bragdoc-template) — A Resume and Bragdoc template built using Typst
 
 ## `~/writing`
 
 **Technē Musings** covers infrastructure ownership, reliability, and lessons from working in IT.
+
 
 - [The Hidden Cost of Infrastructure Nobody Owns](https://vanam.dev/blog/hidden-cost-unowned-infrastructure/)
 - [Your Career: A Resume and Brag Doc in Typst](https://vanam.dev/blog/resume-bragdoc-template/)
@@ -56,7 +58,6 @@ Away from production, I experiment with self-hosting and build tools I want to u
 - [vanam-san/resume-bragdoc-template v1.9](https://github.com/vanam-san/resume-bragdoc-template/releases/tag/v1.9)
 - [vanam-san/wails-template-vue-tailwind v1.3.0](https://github.com/vanam-san/wails-template-vue-tailwind/releases/tag/v1.3.0)
 - [vanam-san/fittrack v1.6.0](https://github.com/vanam-san/fittrack/releases/tag/v1.6.0)
-
 </details>
 
 <details>
@@ -65,5 +66,4 @@ Away from production, I experiment with self-hosting and build tools I want to u
 - [fix: parse bragdoc metrics separately and tidy repo config](https://github.com/vanam-san/resume-bragdoc-template/pull/13) on [vanam-san/resume-bragdoc-template](https://github.com/vanam-san/resume-bragdoc-template)
 - [chore(release): prepare v1.3.0](https://github.com/vanam-san/wails-template-vue-tailwind/pull/3) on [vanam-san/wails-template-vue-tailwind](https://github.com/vanam-san/wails-template-vue-tailwind)
 - [docs(releases): record the v1.6.0 tag date](https://github.com/vanam-san/fittrack/pull/4) on [vanam-san/fittrack](https://github.com/vanam-san/fittrack)
-
 </details>
