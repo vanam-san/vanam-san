@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 620 170" role="img" aria-labelledby="net-title net-desc">
+  <title id="net-title">Animated network map</title>
+  <desc id="net-desc">Data packets travel from the internet through an edge router, a firewall, and a core switch to app, database, and lab servers.</desc>
+  <style>
+    text { font: 13px monospace; fill: #f8fafc; text-anchor: middle; dominant-baseline: central; }
+    .node { fill: #0e1624; stroke: #2a4060; stroke-width: 1.5; }
+    .link { fill: none; stroke: #203149; stroke-width: 2; }
+    .pkt { fill: #6ee7b7; }
+    .ret { fill: #67e8f9; }
+    .led { fill: #6ee7b7; animation: blink 2.4s ease-in-out infinite; }
+    .l2 { animation-delay: .6s; } .l3 { animation-delay: 1.2s; } .l4 { animation-delay: 1.8s; }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: .25; } }
+    @media (prefers-reduced-motion: reduce) {
+      .pkt, .ret { display: none; }
+      .led { animation: none; }
+    }
+  </style>
+  <defs>
+    <path id="to-app" d="M86 85 H460 C485 85 485 35 505 35"/>
+    <path id="to-db" d="M86 85 H505"/>
+    <path id="to-lab" d="M86 85 H460 C485 85 485 135 505 135"/>
+    <path id="from-db" d="M505 85 H86"/>
+  </defs>
+  <rect width="620" height="170" rx="10" fill="#090e17"/>
+
+  <path class="link" d="M86 85 H140"/>
+  <path class="link" d="M220 85 H260"/>
+  <path class="link" d="M340 85 H380"/>
+  <path class="link" d="M460 85 H505"/>
+  <path class="link" d="M460 85 C485 85 485 35 505 35"/>
+  <path class="link" d="M460 85 C485 85 485 135 505 135"/>
+
+  <circle class="node" cx="60" cy="85" r="26"/>
+  <text x="60" y="85">WAN</text>
+  <rect class="node" x="140" y="68" width="80" height="34" rx="6"/>
+  <text x="180" y="85">edge</text>
+  <rect class="node" x="260" y="68" width="80" height="34" rx="6"/>
+  <text x="300" y="85">fw</text>
+  <rect class="node" x="380" y="68" width="80" height="34" rx="6"/>
+  <text x="420" y="85">core</text>
+  <rect class="node" x="505" y="21" width="90" height="28" rx="6"/>
+  <text x="545" y="35">app</text>
+  <rect class="node" x="505" y="71" width="90" height="28" rx="6"/>
+  <text x="545" y="85">db</text>
+  <rect class="node" x="505" y="121" width="90" height="28" rx="6"/>
+  <text x="545" y="135">lab</text>
+
+  <circle class="led" cx="212" cy="76" r="3"/>
+  <circle class="led l2" cx="332" cy="76" r="3"/>
+  <circle class="led l3" cx="452" cy="76" r="3"/>
+  <circle class="led l4" cx="587" cy="29" r="3"/>
+  <circle class="led l2" cx="587" cy="79" r="3"/>
+  <circle class="led l3" cx="587" cy="129" r="3"/>
+
+  <circle class="pkt" r="4">
+    <animateMotion dur="3s" repeatCount="indefinite"><mpath href="#to-app" xlink:href="#to-app"/></animateMotion>
+  </circle>
+  <circle class="pkt" r="4">
+    <animateMotion dur="3s" begin="-1s" repeatCount="indefinite"><mpath href="#to-db" xlink:href="#to-db"/></animateMotion>
+  </circle>
+  <circle class="pkt" r="4">
+    <animateMotion dur="3s" begin="-2s" repeatCount="indefinite"><mpath href="#to-lab" xlink:href="#to-lab"/></animateMotion>
+  </circle>
+  <circle class="ret" r="3">
+    <animateMotion dur="3.5s" begin="-1.5s" repeatCount="indefinite"><mpath href="#from-db" xlink:href="#from-db"/></animateMotion>
+  </circle>
+</svg>

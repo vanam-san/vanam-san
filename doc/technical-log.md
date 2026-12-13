@@ -1,13 +1,53 @@
 # Technical log
 
-Generated from `git log` on 2026-12-13. Newest first. History boundary: full history from the initial commit `3491853` is available in this checkout (530 commits).
+Generated from `git log` on 2026-12-13. Newest first. History boundary: full history from the initial commit `3491853` is available in this checkout (541 commits).
 
 Descriptions are derived from each commit's changed files, diff size, and subject. Commits by readme-scribe are automated README refreshes.
 
-## Uncommitted snapshot · 2026-12-13 · README auto-update and snake refresh
+## Uncommitted snapshot · 2026-12-13 · Network animation and badges
 
 - Author: (pending commit; reconcile on next refresh)
-- Description: Replaces the hand-written project list with readme-scribe `recentRepos`, adds a `recentReleases` section, makes the themed contribution snake the main GitHub visual in place of the disabled activity graph, fixes the "Selected work" link, adds the snake workflow and terminal SVG, removes `assets/cat.gif`, ignores `preview/`, and adds this `doc/` folder.
+- Description: Removes the contribution snake and its workflow, adds an animated network map SVG, replaces the stats cards and plain links with shields.io link, stack, public-repository, and workflow-status badges, restores full `owner/repo` names in the projects and releases lists, and refreshes `doc/`.
+- Files:
+  - `.github/workflows/snake.yml` — deleted
+  - `README.md` — modified
+  - `assets/network.svg` — added
+  - `doc/architecture.md`, `doc/tech-stack.md`, `doc/technical-log.md` — modified
+  - `templates/README.tpl` — modified
+
+## `17c4a46` · 2026-12-13 · Update generated README
+
+- Author: readme-scribe 🤖
+- Description: Automated readme-scribe run re-rendered README.md from the template with fresh feed and pull-request data (1 file changed, 1 insertion(+), 1 deletion(-)).
+- Files:
+  - `README.md` — modified
+
+## `2cca855` · 2026-12-13 · fix(readme): avoid unsupported contains function in template
+
+- Author: Vanam-San
+- Description: Edits the readme-scribe template (1 file changed, 1 insertion(+), 1 deletion(-)).
+- Files:
+  - `templates/README.tpl` — modified
+
+## `88a4baf` · 2026-12-13 · fix(readme): show repo names without the owner prefix
+
+- Author: Vanam-San
+- Description: Edits the readme-scribe template, edits README.md directly (2 files changed, 9 insertions(+), 9 deletions(-)).
+- Files:
+  - `README.md` — modified
+  - `templates/README.tpl` — modified
+
+## `829795b` · 2026-12-13 · Update generated README
+
+- Author: readme-scribe 🤖
+- Description: Automated readme-scribe run re-rendered README.md from the template with fresh feed and pull-request data (1 file changed, 12 insertions(+), 12 deletions(-)).
+- Files:
+  - `README.md` — modified
+
+## `29d591b` · 2026-12-13 · feat(readme): auto-update projects and add contribution snake
+
+- Author: Vanam-San
+- Description: Edits the readme-scribe template, edits README.md directly, changes the README update workflow, changes the cat.gif image asset (12 files changed, 3984 insertions(+), 70 deletions(-)).
 - Files:
   - `.github/workflows/scribe.yml` — modified
   - `.github/workflows/snake.yml` — added
@@ -16,8 +56,53 @@ Descriptions are derived from each commit's changed files, diff size, and subjec
   - `README.md` — modified
   - `assets/cat.gif` — deleted
   - `assets/terminal.svg` — added
-  - `doc/architecture.md`, `doc/technical-log.md`, `doc/tech-stack.md`, `doc/releases.md` — added
+  - `doc/architecture.md` — added
+  - `doc/releases.md` — added
+  - `doc/tech-stack.md` — added
+  - `doc/technical-log.md` — added
   - `templates/README.tpl` — modified
+
+## `688f964` · 2026-12-13 · Update generated README
+
+- Author: readme-scribe 🤖
+- Description: Automated readme-scribe run re-rendered README.md from the template with fresh feed and pull-request data (1 file changed, 1 insertion(+), 1 deletion(-)).
+- Files:
+  - `README.md` — modified
+
+## `9a9de7e` · 2026-12-11 · Update generated README
+
+- Author: readme-scribe 🤖
+- Description: Automated readme-scribe run re-rendered README.md from the template with fresh feed and pull-request data (1 file changed, 6 insertions(+), 6 deletions(-)).
+- Files:
+  - `README.md` — modified
+
+## `2753ace` · 2026-12-10 · Update generated README
+
+- Author: readme-scribe 🤖
+- Description: Automated readme-scribe run re-rendered README.md from the template with fresh feed and pull-request data (1 file changed, 7 insertions(+), 7 deletions(-)).
+- Files:
+  - `README.md` — modified
+
+## `ba69b54` · 2026-12-09 · Update generated README
+
+- Author: readme-scribe 🤖
+- Description: Automated readme-scribe run re-rendered README.md from the template with fresh feed and pull-request data (1 file changed, 7 insertions(+), 7 deletions(-)).
+- Files:
+  - `README.md` — modified
+
+## `b358ccb` · 2026-12-08 · Update generated README
+
+- Author: readme-scribe 🤖
+- Description: Automated readme-scribe run re-rendered README.md from the template with fresh feed and pull-request data (1 file changed, 7 insertions(+), 7 deletions(-)).
+- Files:
+  - `README.md` — modified
+
+## `2e43f69` · 2026-12-07 · Update generated README
+
+- Author: readme-scribe 🤖
+- Description: Automated readme-scribe run re-rendered README.md from the template with fresh feed and pull-request data (1 file changed, 7 insertions(+), 7 deletions(-)).
+- Files:
+  - `README.md` — modified
 
 ## `8cf9ace` · 2026-12-06 · Update generated README
 

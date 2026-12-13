@@ -10,14 +10,26 @@ I lead data center, telecom, and enterprise IT operations. My work spans network
 
 Away from production, I experiment with self-hosting and build tools I want to use.
 
-[vanam.dev](https://vanam.dev) · [Selected work](https://vanam.dev/projects) · [Contact](https://vanam.dev/contact) · [LinkedIn](https://www.linkedin.com/in/vanam-san/)
+[![vanam.dev](https://img.shields.io/badge/vanam.dev-090e17?style=flat-square&logo=astro&logoColor=6ee7b7)](https://vanam.dev)
+[![Selected work](https://img.shields.io/badge/selected_work-090e17?style=flat-square&logo=github&logoColor=6ee7b7)](https://vanam.dev/projects)
+[![Blog](https://img.shields.io/badge/blog-090e17?style=flat-square&logo=rss&logoColor=6ee7b7)](https://vanam.dev/blog)
+[![Contact](https://img.shields.io/badge/contact-090e17?style=flat-square&logo=maildotru&logoColor=6ee7b7)](https://vanam.dev/contact)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-090e17?style=flat-square)](https://www.linkedin.com/in/vanam-san/)
 
 ## `~/projects`
 
 ![Terminal loop showing Manav’s focus, stack, and writing](assets/terminal.svg)
 
+![Go](https://img.shields.io/badge/Go-090e17?style=flat-square&logo=go&logoColor=6ee7b7)
+![Vue](https://img.shields.io/badge/Vue-090e17?style=flat-square&logo=vuedotjs&logoColor=6ee7b7)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-090e17?style=flat-square&logo=tailwindcss&logoColor=6ee7b7)
+![Wails](https://img.shields.io/badge/Wails-090e17?style=flat-square&logo=wails&logoColor=6ee7b7)
+![Docker](https://img.shields.io/badge/Docker-090e17?style=flat-square&logo=docker&logoColor=6ee7b7)
+![Linux](https://img.shields.io/badge/Linux-090e17?style=flat-square&logo=linux&logoColor=6ee7b7)
+![Typst](https://img.shields.io/badge/Typst-090e17?style=flat-square&logo=typst&logoColor=6ee7b7)
+
 {{range recentRepos 4}}
-- [{{slice .Name 10}}]({{.URL}}){{with .Description}} — {{.}}{{end}}
+- [{{.Name}}]({{.URL}}){{with .Description}} — {{.}}{{end}}
 {{- end}}
 
 ## `~/writing`
@@ -30,26 +42,16 @@ Away from production, I experiment with self-hosting and build tools I want to u
 
 ## `~/github`
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vanam-san/vanam-san/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vanam-san/vanam-san/output/github-contribution-grid-snake.svg">
-  <img alt="Animated snake eating the squares of vanam-san's GitHub contribution graph" src="https://raw.githubusercontent.com/vanam-san/vanam-san/output/github-contribution-grid-snake.svg">
-</picture>
+![Animated network map: packets flow from the internet through edge, firewall, and core to app, database, and lab servers](assets/network.svg)
 
-<details>
-<summary>GitHub stats, languages, and streak</summary>
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=vanam-san&show_icons=true&theme=github_dark)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vanam-san&layout=compact&theme=github_dark)
-![Contribution streak](https://streak-stats.demolab.com/?user=vanam-san&theme=github-dark-blue)
-
-</details>
+[![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fvanam-san&query=%24.public_repos&style=flat-square&logo=github&logoColor=6ee7b7&label=public%20repos&labelColor=090e17&color=203149)](https://github.com/vanam-san?tab=repositories)
+[![README auto-update status](https://img.shields.io/github/actions/workflow/status/vanam-san/vanam-san/scribe.yml?branch=master&style=flat-square&logo=githubactions&logoColor=6ee7b7&label=auto-update&labelColor=090e17)](https://github.com/vanam-san/vanam-san/actions/workflows/scribe.yml)
 
 <details>
 <summary>Latest releases</summary>
 
 {{range recentReleases 3 -}}
-- [{{$n := .Name}}{{if gt (len .Name) 10}}{{if eq (slice .Name 0 10) "vanam-san/"}}{{$n = slice .Name 10}}{{end}}{{end}}{{$n}} {{.LastRelease.TagName}}]({{.LastRelease.URL}})
+- [{{.Name}} {{.LastRelease.TagName}}]({{.LastRelease.URL}})
 {{end -}}
 
 </details>
