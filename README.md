@@ -22,9 +22,9 @@ Work in Progress
 
 #### 🔨 My recent Pull Requests
 
+- [docs: add evidence-based engineering guidance](https://github.com/vanam-san/agents.md/pull/2) on [vanam-san/agents.md](https://github.com/vanam-san/agents.md) (today)
 - [docs: add generated repository documentation and v1.5.1 notes](https://github.com/vanam-san/fittrack/pull/2) on [vanam-san/fittrack](https://github.com/vanam-san/fittrack) (1 week ago)
 - [chore(release): prepare v1.2.1](https://github.com/vanam-san/wails-template-vue-tailwind/pull/1) on [vanam-san/wails-template-vue-tailwind](https://github.com/vanam-san/wails-template-vue-tailwind) (1 week ago)
-- [docs: add project instructions and repository documentation](https://github.com/vanam-san/resume-bragdoc-template/pull/12) on [vanam-san/resume-bragdoc-template](https://github.com/vanam-san/resume-bragdoc-template) (1 week ago)
 
 #### 📜 My recent blog posts
 
