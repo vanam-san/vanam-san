@@ -19,7 +19,7 @@ Away from production, I experiment with self-hosting and build tools I want to u
 
 - [fittrack](https://github.com/vanam-san/fittrack) — Desktop fitness tracker app build on wails, go, vue.
 - [wails-template-vue-tailwind](https://github.com/vanam-san/wails-template-vue-tailwind) — Wails template based on Vue, Tailwind, Shade UI
-- [cloudlab](https://github.com/vanam-san/cloudlab) — Docker-based self-hosting lab that lets you deploy independent services.
+- [cloudlab](https://github.com/vanam-san/cloudlab) — Docker-based self-hosting lab that lets you deploy independent services. 
 - [resume-bragdoc-template](https://github.com/vanam-san/resume-bragdoc-template) — A Resume and Bragdoc template built using Typst
 
 ## `~/writing`
