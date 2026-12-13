@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 92" role="img" aria-labelledby="title">
+  <title id="title">Terminal showing infrastructure focus, tech stack, and writing</title>
+  <style>
+    text { font: 16px monospace; }
+    .prompt { fill: #6ee7b7; }
+    .result { fill: #f8fafc; }
+    .slide { animation: rotate 12s step-end infinite; }
+    .two { opacity: 0; animation-delay: 4s; }
+    .three { opacity: 0; animation-delay: 8s; }
+    @keyframes rotate { 0% { opacity: 1; } 33.333% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .slide { animation: none; }
+    }
+  </style>
+  <rect width="620" height="92" rx="10" fill="#090e17"/>
+  <g class="slide">
+    <text x="20" y="34" class="prompt">$ cat ~/focus</text>
+    <text x="20" y="65" class="result">Infrastructure / networking / security</text>
+  </g>
+  <g class="slide two">
+    <text x="20" y="34" class="prompt">$ ls ~/stack</text>
+    <text x="20" y="65" class="result">Go / Vue / Docker / Typst</text>
+  </g>
+  <g class="slide three">
+    <text x="20" y="34" class="prompt">$ head ~/writing</text>
+    <text x="20" y="65" class="result">Technē Musings / vanam.dev</text>
+  </g>
+</svg>

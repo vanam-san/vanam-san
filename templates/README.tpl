@@ -1,54 +1,64 @@
-### Hi there 👋
+# Manav Mehta · vanam.dev
 
-<!--- <align="right" src="assets/cat.gif" width="260">
+`manav@vanam.dev:~$ whoami`
 
-![KittenCatGIF](https://github.com/darth-mnv/darth-mnv/assets/18483618/115903c7-8f0c-4aca-8919-4db2322818e9)  
--->
-Work in Progress
+![Infrastructure, operations, security, and automation](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=6EE7B7&background=090E17&width=560&lines=IT+infrastructure+%26+operations;Networking%2C+security%2C+and+automation;Self-hosting+and+developer+tools)
 
+**Technical Manager — IT & Infrastructure** · Mumbai, India
 
-#### 👷 Check out what I'm currently working on
-{{range recentContributions 4}}
-- [{{.Repo.Name}}]({{.Repo.URL}}) - {{.Repo.Description}} ({{humanize .OccurredAt}})
-{{- end}}
+I lead data center, telecom, and enterprise IT operations. My work spans networking, cloud platforms, security baselines, and automation. I care about the day-to-day work that makes systems reliable: clear runbooks, capacity planning, and changes teams can reproduce.
 
-#### 🌱 My latest projects
+Away from production, I experiment with self-hosting and build tools I want to use.
+
+[vanam.dev](https://vanam.dev) · [Selected work](https://vanam.dev/projects) · [Contact](https://vanam.dev/contact) · [LinkedIn](https://www.linkedin.com/in/vanam-san/)
+
+## `~/projects`
+
+![Terminal loop showing Manav’s focus, stack, and writing](assets/terminal.svg)
+
 {{range recentRepos 4}}
-- [{{.Name}}]({{.URL}}) - {{.Description}}
+- [{{.Name}}]({{.URL}}){{with .Description}} — {{.}}{{end}}
 {{- end}}
 
-<!---#### 🔭 Latest releases I've contributed to
-{{range recentReleases 3}}
-- [{{.Name}}]({{.URL}}) ([{{.LastRelease.TagName}}]({{.LastRelease.URL}}), {{humanize .LastRelease.PublishedAt}}) - {{.Description}}
-{{- end}}-->
+## `~/writing`
 
-#### 🔨 My recent Pull Requests
-{{range recentPullRequests 3}}
-- [{{.Title}}]({{.URL}}) on [{{.Repo.Name}}]({{.Repo.URL}}) ({{humanize .CreatedAt}})
-{{- end}}
+**Technē Musings** covers infrastructure ownership, reliability, and lessons from working in IT.
 
-#### 📜 My recent blog posts
 {{range rss "https://vanam.dev/rss.xml" 5}}
-- [{{.Title}}]({{.URL}}) ({{humanize .PublishedAt}})
+- [{{.Title}}]({{.URL}})
 {{- end}}
 
-#### ⭐ Recent Stars
-{{range recentStars 5}}
-- [{{.Repo.Name}}]({{.Repo.URL}}) - {{.Repo.Description}} ({{humanize .StarredAt}})
-{{- end}}
+## `~/github`
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vanam-san/vanam-san/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vanam-san/vanam-san/output/github-contribution-grid-snake.svg">
+  <img alt="Animated snake eating the squares of vanam-san's GitHub contribution graph" src="https://raw.githubusercontent.com/vanam-san/vanam-san/output/github-contribution-grid-snake.svg">
+</picture>
 
-#### 💬 Feedback
+<details>
+<summary>GitHub stats, languages, and streak</summary>
 
-Say Hello, I don't bite!
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=vanam-san&show_icons=true&theme=github_dark)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vanam-san&layout=compact&theme=github_dark)
+![Contribution streak](https://streak-stats.demolab.com/?user=vanam-san&theme=github-dark-blue)
 
-#### 📫 How to reach me
+</details>
 
-- Linkedin: [linkedin.com/in/athem-m/](https://www.linkedin.com/in/athem-m/)
-<!---
-- Fediverse: https://mastodon.social/@...
-- Blog: https://...
--->
-Want your own self-generating profile page? Check out [readme-scribe](https://github.com/muesli/readme-scribe)!
+<details>
+<summary>Latest releases</summary>
 
-<!-- comments will be preserved -->
+{{range recentReleases 3 -}}
+- [{{.Name}} {{.LastRelease.TagName}}]({{.LastRelease.URL}})
+{{end -}}
+
+</details>
+
+<details>
+<summary>Recent pull requests</summary>
+
+{{range recentPullRequests 3 -}}
+- [{{.Title}}]({{.URL}}) on [{{.Repo.Name}}]({{.Repo.URL}})
+{{end -}}
+
+</details>

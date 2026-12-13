@@ -1,56 +1,67 @@
-### Hi there 👋
+# Manav Mehta · vanam.dev
 
+`manav@vanam.dev:~$ whoami`
 
-Work in Progress
+![Infrastructure, operations, security, and automation](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=6EE7B7&background=090E17&width=560&lines=IT+infrastructure+%26+operations;Networking%2C+security%2C+and+automation;Self-hosting+and+developer+tools)
 
+**Technical Manager — IT & Infrastructure** · Mumbai, India
 
-#### 👷 Check out what I'm currently working on
+I lead data center, telecom, and enterprise IT operations. My work spans networking, cloud platforms, security baselines, and automation. I care about the day-to-day work that makes systems reliable: clear runbooks, capacity planning, and changes teams can reproduce.
 
-- [vanam-san/fittrack](https://github.com/vanam-san/fittrack) - Desktop fitness tracker app build on wails, go, vue. (1 week ago)
-- [vanam-san/wails-template-vue-tailwind](https://github.com/vanam-san/wails-template-vue-tailwind) - Wails template based on Vue, Tailwind, Shade UI (1 week ago)
-- [vanam-san/resume-bragdoc-template](https://github.com/vanam-san/resume-bragdoc-template) - A Resume and Bragdoc template built using Typst (1 week ago)
-- [jarmos-san/agents.md](https://github.com/jarmos-san/agents.md) - A generalised AGENTS.md file to be used by coding agents (e.g. OpenCode, Claude Code, Codex, etc) for general software development practices augmented by LLM agents. (1 week ago)
+Away from production, I experiment with self-hosting and build tools I want to use.
 
-#### 🌱 My latest projects
+[vanam.dev](https://vanam.dev) · [Selected work](https://vanam.dev/projects) · [Contact](https://vanam.dev/contact) · [LinkedIn](https://www.linkedin.com/in/vanam-san/)
 
-- [vanam-san/fittrack](https://github.com/vanam-san/fittrack) - Desktop fitness tracker app build on wails, go, vue.
-- [vanam-san/wails-template-vue-tailwind](https://github.com/vanam-san/wails-template-vue-tailwind) - Wails template based on Vue, Tailwind, Shade UI
-- [vanam-san/cloudlab](https://github.com/vanam-san/cloudlab) - Docker-based self-hosting lab that lets you deploy independent services. 
-- [vanam-san/resume-bragdoc-template](https://github.com/vanam-san/resume-bragdoc-template) - A Resume and Bragdoc template built using Typst
+## `~/projects`
 
+![Terminal loop showing Manav’s focus, stack, and writing](assets/terminal.svg)
 
+- [fittrack](https://github.com/vanam-san/fittrack) — Desktop fitness tracker app build on wails, go, vue.
+- [wails-template-vue-tailwind](https://github.com/vanam-san/wails-template-vue-tailwind) — Wails template based on Vue, Tailwind, Shade UI
+- [cloudlab](https://github.com/vanam-san/cloudlab) — Docker-based self-hosting lab that lets you deploy independent services.
+- [resume-bragdoc-template](https://github.com/vanam-san/resume-bragdoc-template) — A Resume and Bragdoc template built using Typst
 
-#### 🔨 My recent Pull Requests
+## `~/writing`
 
-- [docs: add evidence-based engineering guidance](https://github.com/vanam-san/agents.md/pull/2) on [vanam-san/agents.md](https://github.com/vanam-san/agents.md) (today)
-- [docs: add generated repository documentation and v1.5.1 notes](https://github.com/vanam-san/fittrack/pull/2) on [vanam-san/fittrack](https://github.com/vanam-san/fittrack) (1 week ago)
-- [chore(release): prepare v1.2.1](https://github.com/vanam-san/wails-template-vue-tailwind/pull/1) on [vanam-san/wails-template-vue-tailwind](https://github.com/vanam-san/wails-template-vue-tailwind) (1 week ago)
+**Technē Musings** covers infrastructure ownership, reliability, and lessons from working in IT.
 
-#### 📜 My recent blog posts
+- [The Hidden Cost of Infrastructure Nobody Owns](https://vanam.dev/blog/hidden-cost-unowned-infrastructure/)
+- [Your Career: A Resume and Brag Doc in Typst](https://vanam.dev/blog/resume-bragdoc-template/)
+- [How to Benchmark a VPS Properly](https://vanam.dev/blog/benchmarking-vps-properly/)
+- [From In-Person to AI: Lessons in Interviewing](https://vanam.dev/blog/lessons-in-interviewing/)
+- [99.95% Uptime: What That Actually Means in Minutes of Downtime](https://vanam.dev/blog/uptime-99-95-minutes/)
 
-- [The Hidden Cost of Infrastructure Nobody Owns](https://vanam.dev/blog/hidden-cost-unowned-infrastructure/) (1 month ago)
-- [Your Career: A Resume and Brag Doc in Typst](https://vanam.dev/blog/resume-bragdoc-template/) (1 month ago)
-- [How to Benchmark a VPS Properly](https://vanam.dev/blog/benchmarking-vps-properly/) (1 month ago)
-- [From In-Person to AI: Lessons in Interviewing](https://vanam.dev/blog/lessons-in-interviewing/) (2 months ago)
-- [99.95% Uptime: What That Actually Means in Minutes of Downtime](https://vanam.dev/blog/uptime-99-95-minutes/) (2 months ago)
+## `~/github`
 
-#### ⭐ Recent Stars
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vanam-san/vanam-san/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vanam-san/vanam-san/output/github-contribution-grid-snake.svg">
+  <img alt="Animated snake eating the squares of vanam-san's GitHub contribution graph" src="https://raw.githubusercontent.com/vanam-san/vanam-san/output/github-contribution-grid-snake.svg">
+</picture>
 
-- [weburz/crisp](https://github.com/weburz/crisp) - A linter for Git commit messages (2 years ago)
-- [weburz/terox](https://github.com/weburz/terox) - A CLI tool to scaffold project repositories from prebuilt templates (2 years ago)
-- [Kludex/fastapi-tips](https://github.com/Kludex/fastapi-tips) - FastAPI Tips by The FastAPI Expert! (2 years ago)
-- [zhanymkanov/fastapi-best-practices](https://github.com/zhanymkanov/fastapi-best-practices) - FastAPI Best Practices and Conventions we used at our startup (2 years ago)
-- [charmbracelet/bubbletea](https://github.com/charmbracelet/bubbletea) - A powerful little TUI framework 🏗 (2 years ago)
+<details>
+<summary>GitHub stats, languages, and streak</summary>
 
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=vanam-san&show_icons=true&theme=github_dark)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vanam-san&layout=compact&theme=github_dark)
+![Contribution streak](https://streak-stats.demolab.com/?user=vanam-san&theme=github-dark-blue)
 
-#### 💬 Feedback
+</details>
 
-Say Hello, I don't bite!
+<details>
+<summary>Latest releases</summary>
 
-#### 📫 How to reach me
+- [vanam-erudite v2.5.0](https://github.com/vanam-san/vanam-erudite/releases/tag/v2.5.0)
+- [fittrack v1.6.0](https://github.com/vanam-san/fittrack/releases/tag/v1.6.0)
+- [wails-template-vue-tailwind v1.3.0](https://github.com/vanam-san/wails-template-vue-tailwind/releases/tag/v1.3.0)
 
-- Linkedin: [linkedin.com/in/athem-m/](https://www.linkedin.com/in/athem-m/)
+</details>
 
-Want your own self-generating profile page? Check out [readme-scribe](https://github.com/muesli/readme-scribe)!
+<details>
+<summary>Recent pull requests</summary>
 
+- [docs: add generated repository documentation and v1.5.1 notes](https://github.com/vanam-san/fittrack/pull/2) on [vanam-san/fittrack](https://github.com/vanam-san/fittrack)
+- [chore(release): prepare v1.2.1](https://github.com/vanam-san/wails-template-vue-tailwind/pull/1) on [vanam-san/wails-template-vue-tailwind](https://github.com/vanam-san/wails-template-vue-tailwind)
+- [docs: add project instructions and repository documentation](https://github.com/vanam-san/resume-bragdoc-template/pull/12) on [vanam-san/resume-bragdoc-template](https://github.com/vanam-san/resume-bragdoc-template)
 
+</details>
