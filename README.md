@@ -29,10 +29,10 @@ Away from production, I experiment with self-hosting and build tools I want to u
 ![Typst](https://img.shields.io/badge/Typst-090e17?style=flat-square&logo=typst&logoColor=6ee7b7)
 
 
+- [vanam-san/tauri-vue-starter](https://github.com/vanam-san/tauri-vue-starter) — Application starter repo using Tauri v2, Vue.js and Shade UI
 - [vanam-san/fittrack](https://github.com/vanam-san/fittrack) — Desktop fitness tracker app build on wails, go, vue.
 - [vanam-san/wails-template-vue-tailwind](https://github.com/vanam-san/wails-template-vue-tailwind) — Wails template based on Vue, Tailwind, Shade UI
 - [vanam-san/cloudlab](https://github.com/vanam-san/cloudlab) — Docker-based self-hosting lab that lets you deploy independent services. 
-- [vanam-san/resume-bragdoc-template](https://github.com/vanam-san/resume-bragdoc-template) — A Resume and Bragdoc template built using Typst
 
 ## `~/writing`
 
