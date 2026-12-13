@@ -49,7 +49,7 @@ Away from production, I experiment with self-hosting and build tools I want to u
 <summary>Latest releases</summary>
 
 {{range recentReleases 3 -}}
-- [{{if contains .Name "vanam-san/"}}{{slice .Name 10}}{{else}}{{.Name}}{{end}} {{.LastRelease.TagName}}]({{.LastRelease.URL}})
+- [{{$n := .Name}}{{if gt (len .Name) 10}}{{if eq (slice .Name 0 10) "vanam-san/"}}{{$n = slice .Name 10}}{{end}}{{end}}{{$n}} {{.LastRelease.TagName}}]({{.LastRelease.URL}})
 {{end -}}
 
 </details>
