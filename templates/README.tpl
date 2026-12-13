@@ -17,7 +17,7 @@ Away from production, I experiment with self-hosting and build tools I want to u
 ![Terminal loop showing Manav’s focus, stack, and writing](assets/terminal.svg)
 
 {{range recentRepos 4}}
-- [{{.Name}}]({{.URL}}){{with .Description}} — {{.}}{{end}}
+- [{{slice .Name 10}}]({{.URL}}){{with .Description}} — {{.}}{{end}}
 {{- end}}
 
 ## `~/writing`
@@ -49,7 +49,7 @@ Away from production, I experiment with self-hosting and build tools I want to u
 <summary>Latest releases</summary>
 
 {{range recentReleases 3 -}}
-- [{{.Name}} {{.LastRelease.TagName}}]({{.LastRelease.URL}})
+- [{{if contains .Name "vanam-san/"}}{{slice .Name 10}}{{else}}{{.Name}}{{end}} {{.LastRelease.TagName}}]({{.LastRelease.URL}})
 {{end -}}
 
 </details>

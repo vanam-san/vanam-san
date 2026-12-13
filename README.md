@@ -17,10 +17,10 @@ Away from production, I experiment with self-hosting and build tools I want to u
 ![Terminal loop showing Manav’s focus, stack, and writing](assets/terminal.svg)
 
 
-- [vanam-san/fittrack](https://github.com/vanam-san/fittrack) — Desktop fitness tracker app build on wails, go, vue.
-- [vanam-san/wails-template-vue-tailwind](https://github.com/vanam-san/wails-template-vue-tailwind) — Wails template based on Vue, Tailwind, Shade UI
-- [vanam-san/cloudlab](https://github.com/vanam-san/cloudlab) — Docker-based self-hosting lab that lets you deploy independent services. 
-- [vanam-san/resume-bragdoc-template](https://github.com/vanam-san/resume-bragdoc-template) — A Resume and Bragdoc template built using Typst
+- [fittrack](https://github.com/vanam-san/fittrack) — Desktop fitness tracker app build on wails, go, vue.
+- [wails-template-vue-tailwind](https://github.com/vanam-san/wails-template-vue-tailwind) — Wails template based on Vue, Tailwind, Shade UI
+- [cloudlab](https://github.com/vanam-san/cloudlab) — Docker-based self-hosting lab that lets you deploy independent services.
+- [resume-bragdoc-template](https://github.com/vanam-san/resume-bragdoc-template) — A Resume and Bragdoc template built using Typst
 
 ## `~/writing`
 
@@ -53,9 +53,9 @@ Away from production, I experiment with self-hosting and build tools I want to u
 <details>
 <summary>Latest releases</summary>
 
-- [vanam-san/resume-bragdoc-template v1.9](https://github.com/vanam-san/resume-bragdoc-template/releases/tag/v1.9)
-- [vanam-san/wails-template-vue-tailwind v1.3.0](https://github.com/vanam-san/wails-template-vue-tailwind/releases/tag/v1.3.0)
-- [vanam-san/fittrack v1.6.0](https://github.com/vanam-san/fittrack/releases/tag/v1.6.0)
+- [resume-bragdoc-template v1.9](https://github.com/vanam-san/resume-bragdoc-template/releases/tag/v1.9)
+- [wails-template-vue-tailwind v1.3.0](https://github.com/vanam-san/wails-template-vue-tailwind/releases/tag/v1.3.0)
+- [fittrack v1.6.0](https://github.com/vanam-san/fittrack/releases/tag/v1.6.0)
 </details>
 
 <details>
