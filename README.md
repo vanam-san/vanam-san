@@ -63,7 +63,7 @@ Away from production, I experiment with self-hosting and build tools I want to u
 <details>
 <summary>Recent pull requests</summary>
 
-- [fix: parse bragdoc metrics separately and tidy repo config](https://github.com/vanam-san/resume-bragdoc-template/pull/13) on [vanam-san/resume-bragdoc-template](https://github.com/vanam-san/resume-bragdoc-template)
-- [chore(release): prepare v1.3.0](https://github.com/vanam-san/wails-template-vue-tailwind/pull/3) on [vanam-san/wails-template-vue-tailwind](https://github.com/vanam-san/wails-template-vue-tailwind)
-- [docs(releases): record the v1.6.0 tag date](https://github.com/vanam-san/fittrack/pull/4) on [vanam-san/fittrack](https://github.com/vanam-san/fittrack)
+- [ci: build Android on runners with Gradle caching and a debug APK artifact](https://github.com/vanam-san/tauri-vue-starter/pull/9) on [vanam-san/tauri-vue-starter](https://github.com/vanam-san/tauri-vue-starter)
+- [fix(dashboard): keep the Traffic sources legend inside its card](https://github.com/vanam-san/tauri-vue-starter/pull/8) on [vanam-san/tauri-vue-starter](https://github.com/vanam-san/tauri-vue-starter)
+- [docs(readme): separate desktop and Android screenshots](https://github.com/vanam-san/tauri-vue-starter/pull/7) on [vanam-san/tauri-vue-starter](https://github.com/vanam-san/tauri-vue-starter)
 </details>
