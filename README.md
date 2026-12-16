@@ -29,10 +29,10 @@ Away from production, I experiment with self-hosting and build tools I want to u
 ![Typst](https://img.shields.io/badge/Typst-090e17?style=flat-square&logo=typst&logoColor=6ee7b7)
 
 
+- [vanam-san/cuneva](https://github.com/vanam-san/cuneva)
 - [vanam-san/tauri-vue-starter](https://github.com/vanam-san/tauri-vue-starter) — Application starter repo using Tauri v2, Vue.js and Shade UI
 - [vanam-san/fittrack](https://github.com/vanam-san/fittrack) — Desktop fitness tracker app build on wails, go, vue.
 - [vanam-san/wails-template-vue-tailwind](https://github.com/vanam-san/wails-template-vue-tailwind) — Wails template based on Vue, Tailwind, Shade UI
-- [vanam-san/cloudlab](https://github.com/vanam-san/cloudlab) — Docker-based self-hosting lab that lets you deploy independent services. 
 
 ## `~/writing`
 
@@ -55,15 +55,15 @@ Away from production, I experiment with self-hosting and build tools I want to u
 <details>
 <summary>Latest releases</summary>
 
+- [vanam-san/tauri-vue-starter v1.1.0](https://github.com/vanam-san/tauri-vue-starter/releases/tag/v1.1.0)
 - [vanam-san/resume-bragdoc-template v1.9](https://github.com/vanam-san/resume-bragdoc-template/releases/tag/v1.9)
 - [vanam-san/wails-template-vue-tailwind v1.3.0](https://github.com/vanam-san/wails-template-vue-tailwind/releases/tag/v1.3.0)
-- [vanam-san/fittrack v1.6.0](https://github.com/vanam-san/fittrack/releases/tag/v1.6.0)
 </details>
 
 <details>
 <summary>Recent pull requests</summary>
 
-- [ci: build Android on runners with Gradle caching and a debug APK artifact](https://github.com/vanam-san/tauri-vue-starter/pull/9) on [vanam-san/tauri-vue-starter](https://github.com/vanam-san/tauri-vue-starter)
-- [fix(dashboard): keep the Traffic sources legend inside its card](https://github.com/vanam-san/tauri-vue-starter/pull/8) on [vanam-san/tauri-vue-starter](https://github.com/vanam-san/tauri-vue-starter)
-- [docs(readme): separate desktop and Android screenshots](https://github.com/vanam-san/tauri-vue-starter/pull/7) on [vanam-san/tauri-vue-starter](https://github.com/vanam-san/tauri-vue-starter)
+- [ci: pause macOS builds until GitHub runners are available](https://github.com/vanam-san/tauri-vue-starter/pull/15) on [vanam-san/tauri-vue-starter](https://github.com/vanam-san/tauri-vue-starter)
+- [chore(release): v1.1.0](https://github.com/vanam-san/tauri-vue-starter/pull/14) on [vanam-san/tauri-vue-starter](https://github.com/vanam-san/tauri-vue-starter)
+- [feat(release): build short release notes with downloads and a diff link](https://github.com/vanam-san/tauri-vue-starter/pull/13) on [vanam-san/tauri-vue-starter](https://github.com/vanam-san/tauri-vue-starter)
 </details>
