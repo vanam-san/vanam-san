@@ -55,15 +55,15 @@ Away from production, I experiment with self-hosting and build tools I want to u
 <details>
 <summary>Latest releases</summary>
 
+- [vanam-san/vanam-erudite v2.6.0](https://github.com/vanam-san/vanam-erudite/releases/tag/v2.6.0)
 - [vanam-san/tauri-vue-starter v1.1.0](https://github.com/vanam-san/tauri-vue-starter/releases/tag/v1.1.0)
 - [vanam-san/resume-bragdoc-template v1.9](https://github.com/vanam-san/resume-bragdoc-template/releases/tag/v1.9)
-- [vanam-san/wails-template-vue-tailwind v1.3.0](https://github.com/vanam-san/wails-template-vue-tailwind/releases/tag/v1.3.0)
 </details>
 
 <details>
 <summary>Recent pull requests</summary>
 
+- [feat(ui): redesign layout and improve SEO across all pages](https://github.com/vanam-san/vanam-erudite/pull/49) on [vanam-san/vanam-erudite](https://github.com/vanam-san/vanam-erudite)
 - [ci: pause macOS builds until GitHub runners are available](https://github.com/vanam-san/tauri-vue-starter/pull/15) on [vanam-san/tauri-vue-starter](https://github.com/vanam-san/tauri-vue-starter)
 - [chore(release): v1.1.0](https://github.com/vanam-san/tauri-vue-starter/pull/14) on [vanam-san/tauri-vue-starter](https://github.com/vanam-san/tauri-vue-starter)
-- [feat(release): build short release notes with downloads and a diff link](https://github.com/vanam-san/tauri-vue-starter/pull/13) on [vanam-san/tauri-vue-starter](https://github.com/vanam-san/tauri-vue-starter)
 </details>
