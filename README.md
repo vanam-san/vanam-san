@@ -75,8 +75,8 @@ Got something interesting, or an infrastructure problem worth untangling? [Reach
 <details>
 <summary>Recent pull requests</summary>
 
-- [feat(ui): redesign layout and improve SEO across all pages](https://github.com/vanam-san/vanam-erudite/pull/49) on [vanam-erudite](https://github.com/vanam-san/vanam-erudite)
-- [ci: pause macOS builds until GitHub runners are available](https://github.com/vanam-san/tauri-vue-starter/pull/15) on [tauri-vue-starter](https://github.com/vanam-san/tauri-vue-starter)
-- [chore(release): v1.1.0](https://github.com/vanam-san/tauri-vue-starter/pull/14) on [tauri-vue-starter](https://github.com/vanam-san/tauri-vue-starter)
+- [chore(release): v1.2.2](https://github.com/vanam-san/cuneva/pull/3) on [cuneva](https://github.com/vanam-san/cuneva)
+- [chore(release): v1.2.1](https://github.com/vanam-san/cuneva/pull/2) on [cuneva](https://github.com/vanam-san/cuneva)
+- [chore(release): v1.2.0](https://github.com/vanam-san/cuneva/pull/1) on [cuneva](https://github.com/vanam-san/cuneva)
 
 </details>
