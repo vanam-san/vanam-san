@@ -16,7 +16,7 @@ flowchart LR
     gql["GitHub GraphQL API<br/>recentRepos, recentReleases,<br/>recentPullRequests"]
   end
 
-  badges["shields.io badges<br/>static, GitHub REST"]
+  badges["shields.io badges<br/>static, GitHub, website status"]
   profile["github.com/vanam-san<br/>profile page"]
 
   tpl --> scribe
@@ -30,7 +30,7 @@ flowchart LR
 
 ## Components
 
-- **Template (`templates/README.tpl`)**: static profile copy, a contact call to action, link and stack badges, and markscribe expressions for blog posts, recent repositories, releases, and pull requests. Own repository names are shown without the `vanam-san/` prefix.
+- **Template (`templates/README.tpl`)**: static profile copy, a contact call to action, link and stack badges, and markscribe expressions for blog posts, recent repositories, releases, and pull requests. Repository names are shown in full `owner/repo` form.
 - **README workflow (`scribe.yml`)**: runs `muesli/readme-scribe` (pinned to a commit SHA) with the `SCRIBE_TOKEN` secret, writes `README.md`, and commits changes with `stefanzweifel/git-auto-commit-action`.
 - **Animations (`assets/terminal.svg`, `assets/network.svg`)**: standalone SVGs with a 1px border. The network map sits under the bio. The terminal loop uses CSS animation. The network map uses SMIL `animateMotion` for packets and CSS for status lights. Both respect `prefers-reduced-motion`.
-- **Badges**: shields.io static badges for links and for the Ops and Builds stack rows, and a dynamic JSON badge for the public repository count from the GitHub REST API.
+- **Badges**: shields.io static badges for links and for the Ops and Builds stack rows; dynamic JSON badges for the public repository and gist counts from the GitHub REST API; a GitHub followers badge; and a website-status badge that checks vanam.dev.

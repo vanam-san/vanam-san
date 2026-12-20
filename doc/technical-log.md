@@ -1,13 +1,29 @@
 # Technical log
 
-Generated from `git log` on 2026-12-20. Newest first. History boundary: full history from the initial commit `3491853` is available in this checkout (547 commits).
+Generated from `git log` on 2026-12-20. Newest first. History boundary: full history from the initial commit `3491853` is available in this checkout (549 commits).
 
 Descriptions are derived from each commit's changed files, diff size, and subject. Commits by readme-scribe are automated README refreshes.
 
-## Uncommitted snapshot · 2026-12-20 · README review improvements
+## Uncommitted snapshot · 2026-12-20 · Activity badges and full repo names
 
 - Author: (pending commit; reconcile on next refresh)
-- Description: Removes the typing banner and the auto-update status badge, moves the network map under the bio, renames `~/github` to `~/activity`, splits the stack badges into Ops and Builds rows taken from vanam.dev, adds a contact call to action and writing links, drops the `vanam-san/` prefix from own repo names, adds borders to both SVGs, swaps the terminal "stack" frame for uptime, pins `muesli/readme-scribe` to a commit SHA, runs the workflow twice a day, and switches the bot and Dependabot commit prefixes to Conventional Commits.
+- Description: Adds followers, vanam.dev website-status, and public-gists badges next to the public repos badge in `~/activity`, switches the projects, releases, and pull-request lists back to full `owner/repo` names, and refreshes `doc/`.
+- Files:
+  - `README.md` — modified
+  - `doc/architecture.md`, `doc/tech-stack.md`, `doc/technical-log.md` — modified
+  - `templates/README.tpl` — modified
+
+## `339ffa9` · 2026-12-20 · chore(readme): refresh generated content
+
+- Author: readme-scribe 🤖
+- Description: Automated readme-scribe run re-rendered README.md from the template with fresh feed and pull-request data (1 file changed, 3 insertions(+), 3 deletions(-)).
+- Files:
+  - `README.md` — modified
+
+## `f247064` · 2026-12-20 · feat(readme): tighten profile layout, stack badges, and workflow
+
+- Author: Vanam-San
+- Description: Removes the typing banner and the auto-update status badge, moves the network map under the bio, renames `~/github` to `~/activity`, splits the stack badges into Ops and Builds rows taken from vanam.dev, adds a contact call to action and writing links, drops the `vanam-san/` prefix from own repo names, adds borders to both SVGs, swaps the terminal "stack" frame for uptime, pins `muesli/readme-scribe` to a commit SHA, runs the workflow twice a day, and switches the bot and Dependabot commit prefixes to Conventional Commits (10 files changed, 156 insertions(+), 91 deletions(-)).
 - Files:
   - `.github/dependabot.yml` — modified
   - `.github/workflows/scribe.yml` — modified
