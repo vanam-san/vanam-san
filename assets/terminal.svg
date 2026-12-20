@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 92" role="img" aria-labelledby="title">
-  <title id="title">Terminal showing infrastructure focus, tech stack, and writing</title>
+  <title id="title">Terminal showing infrastructure focus, uptime, and writing</title>
   <style>
     text { font: 16px monospace; }
     .prompt { fill: #6ee7b7; }
@@ -12,14 +12,14 @@
       .slide { animation: none; }
     }
   </style>
-  <rect width="620" height="92" rx="10" fill="#090e17"/>
+  <rect x="0.5" y="0.5" width="619" height="91" rx="10" fill="#090e17" stroke="#203149"/>
   <g class="slide">
     <text x="20" y="34" class="prompt">$ cat ~/focus</text>
     <text x="20" y="65" class="result">Infrastructure / networking / security</text>
   </g>
   <g class="slide two">
-    <text x="20" y="34" class="prompt">$ ls ~/stack</text>
-    <text x="20" y="65" class="result">Go / Vue / Docker / Typst</text>
+    <text x="20" y="34" class="prompt">$ uptime</text>
+    <text x="20" y="65" class="result">99.95% across production workloads</text>
   </g>
   <g class="slide three">
     <text x="20" y="34" class="prompt">$ head ~/writing</text>

@@ -1,13 +1,60 @@
 # Technical log
 
-Generated from `git log` on 2026-12-13. Newest first. History boundary: full history from the initial commit `3491853` is available in this checkout (541 commits).
+Generated from `git log` on 2026-12-20. Newest first. History boundary: full history from the initial commit `3491853` is available in this checkout (547 commits).
 
 Descriptions are derived from each commit's changed files, diff size, and subject. Commits by readme-scribe are automated README refreshes.
 
-## Uncommitted snapshot · 2026-12-13 · Network animation and badges
+## Uncommitted snapshot · 2026-12-20 · README review improvements
 
 - Author: (pending commit; reconcile on next refresh)
-- Description: Removes the contribution snake and its workflow, adds an animated network map SVG, replaces the stats cards and plain links with shields.io link, stack, public-repository, and workflow-status badges, restores full `owner/repo` names in the projects and releases lists, and refreshes `doc/`.
+- Description: Removes the typing banner and the auto-update status badge, moves the network map under the bio, renames `~/github` to `~/activity`, splits the stack badges into Ops and Builds rows taken from vanam.dev, adds a contact call to action and writing links, drops the `vanam-san/` prefix from own repo names, adds borders to both SVGs, swaps the terminal "stack" frame for uptime, pins `muesli/readme-scribe` to a commit SHA, runs the workflow twice a day, and switches the bot and Dependabot commit prefixes to Conventional Commits.
+- Files:
+  - `.github/dependabot.yml` — modified
+  - `.github/workflows/scribe.yml` — modified
+  - `README.md` — modified
+  - `assets/network.svg`, `assets/terminal.svg` — modified
+  - `doc/architecture.md`, `doc/releases.md`, `doc/tech-stack.md`, `doc/technical-log.md` — modified
+  - `templates/README.tpl` — modified
+
+## `a26ad78` · 2026-12-19 · Update generated README
+
+- Author: readme-scribe 🤖
+- Description: Automated readme-scribe run re-rendered README.md from the template with fresh feed and pull-request data (1 file changed, 2 insertions(+), 2 deletions(-)).
+- Files:
+  - `README.md` — modified
+
+## `4596736` · 2026-12-16 · Update generated README
+
+- Author: readme-scribe 🤖
+- Description: Automated readme-scribe run re-rendered README.md from the template with fresh feed and pull-request data (1 file changed, 5 insertions(+), 5 deletions(-)).
+- Files:
+  - `README.md` — modified
+
+## `fbbd7bd` · 2026-12-15 · Update generated README
+
+- Author: readme-scribe 🤖
+- Description: Automated readme-scribe run re-rendered README.md from the template with fresh feed and pull-request data (1 file changed, 3 insertions(+), 3 deletions(-)).
+- Files:
+  - `README.md` — modified
+
+## `baee9dc` · 2026-12-13 · Update generated README
+
+- Author: readme-scribe 🤖
+- Description: Automated readme-scribe run re-rendered README.md from the template with fresh feed and pull-request data (1 file changed, 1 insertion(+), 1 deletion(-)).
+- Files:
+  - `README.md` — modified
+
+## `6f15dcc` · 2026-12-13 · Update generated README
+
+- Author: readme-scribe 🤖
+- Description: Automated readme-scribe run re-rendered README.md from the template with fresh feed and pull-request data (1 file changed, 3 insertions(+), 3 deletions(-)).
+- Files:
+  - `README.md` — modified
+
+## `29f34dd` · 2026-12-13 · feat(readme): replace snake with network animation and badges
+
+- Author: Vanam-San
+- Description: Removes the contribution snake and its workflow, adds an animated network map SVG, replaces the stats cards and plain links with shields.io link, stack, public-repository, and workflow-status badges, restores full `owner/repo` names in the projects and releases lists, and refreshes `doc/` (7 files changed, 217 insertions(+), 100 deletions(-)).
 - Files:
   - `.github/workflows/snake.yml` — deleted
   - `README.md` — modified
