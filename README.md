@@ -42,10 +42,10 @@ Got something interesting, or an infrastructure problem worth untangling? [Reach
 ![Typst](https://img.shields.io/badge/Typst-203149?style=flat-square&logo=typst&logoColor=6ee7b7)
 ![Astro](https://img.shields.io/badge/Astro-203149?style=flat-square&logo=astro&logoColor=6ee7b7)
 
-- [cuneva](https://github.com/vanam-san/cuneva)
-- [tauri-vue-starter](https://github.com/vanam-san/tauri-vue-starter) — Application starter repo using Tauri v2, Vue.js and Shade UI
-- [fittrack](https://github.com/vanam-san/fittrack) — Desktop fitness tracker app build on wails, go, vue.
-- [wails-template-vue-tailwind](https://github.com/vanam-san/wails-template-vue-tailwind) — Wails template based on Vue, Tailwind, Shade UI
+- [vanam-san/cuneva](https://github.com/vanam-san/cuneva)
+- [vanam-san/tauri-vue-starter](https://github.com/vanam-san/tauri-vue-starter) — Application starter repo using Tauri v2, Vue.js and Shade UI
+- [vanam-san/fittrack](https://github.com/vanam-san/fittrack) — Desktop fitness tracker app build on wails, go, vue.
+- [vanam-san/wails-template-vue-tailwind](https://github.com/vanam-san/wails-template-vue-tailwind) — Wails template based on Vue, Tailwind, Shade UI
 
 ## `~/writing`
 
@@ -62,21 +62,24 @@ Got something interesting, or an infrastructure problem worth untangling? [Reach
 ## `~/activity`
 
 [![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fvanam-san&query=%24.public_repos&style=flat-square&logo=github&logoColor=6ee7b7&label=public%20repos&labelColor=203149&color=2a4060)](https://github.com/vanam-san?tab=repositories)
+[![Followers](https://img.shields.io/github/followers/vanam-san?style=flat-square&logo=github&logoColor=6ee7b7&label=followers&labelColor=203149&color=2a4060)](https://github.com/vanam-san?tab=followers)
+[![vanam.dev status](https://img.shields.io/website?url=https%3A%2F%2Fvanam.dev&style=flat-square&logo=astro&logoColor=6ee7b7&label=vanam.dev&up_message=online&down_message=offline&labelColor=203149&color=2a4060)](https://vanam.dev)
+[![Public gists](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fvanam-san&query=%24.public_gists&style=flat-square&logo=github&logoColor=6ee7b7&label=gists&labelColor=203149&color=2a4060)](https://gist.github.com/vanam-san)
 
 <details>
 <summary>Latest releases</summary>
 
-- [vanam-erudite v2.6.0](https://github.com/vanam-san/vanam-erudite/releases/tag/v2.6.0)
-- [tauri-vue-starter v1.1.0](https://github.com/vanam-san/tauri-vue-starter/releases/tag/v1.1.0)
-- [resume-bragdoc-template v1.9](https://github.com/vanam-san/resume-bragdoc-template/releases/tag/v1.9)
+- [vanam-san/vanam-erudite v2.6.0](https://github.com/vanam-san/vanam-erudite/releases/tag/v2.6.0)
+- [vanam-san/tauri-vue-starter v1.1.0](https://github.com/vanam-san/tauri-vue-starter/releases/tag/v1.1.0)
+- [vanam-san/resume-bragdoc-template v1.9](https://github.com/vanam-san/resume-bragdoc-template/releases/tag/v1.9)
 
 </details>
 
 <details>
 <summary>Recent pull requests</summary>
 
-- [chore(release): v1.2.2](https://github.com/vanam-san/cuneva/pull/3) on [cuneva](https://github.com/vanam-san/cuneva)
-- [chore(release): v1.2.1](https://github.com/vanam-san/cuneva/pull/2) on [cuneva](https://github.com/vanam-san/cuneva)
-- [chore(release): v1.2.0](https://github.com/vanam-san/cuneva/pull/1) on [cuneva](https://github.com/vanam-san/cuneva)
+- [chore(release): v1.2.2](https://github.com/vanam-san/cuneva/pull/3) on [vanam-san/cuneva](https://github.com/vanam-san/cuneva)
+- [chore(release): v1.2.1](https://github.com/vanam-san/cuneva/pull/2) on [vanam-san/cuneva](https://github.com/vanam-san/cuneva)
+- [chore(release): v1.2.0](https://github.com/vanam-san/cuneva/pull/1) on [vanam-san/cuneva](https://github.com/vanam-san/cuneva)
 
 </details>

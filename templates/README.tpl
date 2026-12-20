@@ -43,7 +43,7 @@ Got something interesting, or an infrastructure problem worth untangling? [Reach
 ![Astro](https://img.shields.io/badge/Astro-203149?style=flat-square&logo=astro&logoColor=6ee7b7)
 
 {{range recentRepos 4 -}}
-- [{{slice .Name 10}}]({{.URL}}){{with .Description}} — {{.}}{{end}}
+- [{{.Name}}]({{.URL}}){{with .Description}} — {{.}}{{end}}
 {{end}}
 ## `~/writing`
 
@@ -57,12 +57,15 @@ Got something interesting, or an infrastructure problem worth untangling? [Reach
 ## `~/activity`
 
 [![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fvanam-san&query=%24.public_repos&style=flat-square&logo=github&logoColor=6ee7b7&label=public%20repos&labelColor=203149&color=2a4060)](https://github.com/vanam-san?tab=repositories)
+[![Followers](https://img.shields.io/github/followers/vanam-san?style=flat-square&logo=github&logoColor=6ee7b7&label=followers&labelColor=203149&color=2a4060)](https://github.com/vanam-san?tab=followers)
+[![vanam.dev status](https://img.shields.io/website?url=https%3A%2F%2Fvanam.dev&style=flat-square&logo=astro&logoColor=6ee7b7&label=vanam.dev&up_message=online&down_message=offline&labelColor=203149&color=2a4060)](https://vanam.dev)
+[![Public gists](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fvanam-san&query=%24.public_gists&style=flat-square&logo=github&logoColor=6ee7b7&label=gists&labelColor=203149&color=2a4060)](https://gist.github.com/vanam-san)
 
 <details>
 <summary>Latest releases</summary>
 
 {{range recentReleases 3 -}}
-- [{{$n := .Name}}{{if gt (len .Name) 10}}{{if eq (slice .Name 0 10) "vanam-san/"}}{{$n = slice .Name 10}}{{end}}{{end}}{{$n}} {{.LastRelease.TagName}}]({{.LastRelease.URL}})
+- [{{.Name}} {{.LastRelease.TagName}}]({{.LastRelease.URL}})
 {{end}}
 </details>
 
@@ -70,6 +73,6 @@ Got something interesting, or an infrastructure problem worth untangling? [Reach
 <summary>Recent pull requests</summary>
 
 {{range recentPullRequests 3 -}}
-- [{{.Title}}]({{.URL}}) on [{{$n := .Repo.Name}}{{if gt (len .Repo.Name) 10}}{{if eq (slice .Repo.Name 0 10) "vanam-san/"}}{{$n = slice .Repo.Name 10}}{{end}}{{end}}{{$n}}]({{.Repo.URL}})
+- [{{.Title}}]({{.URL}}) on [{{.Repo.Name}}]({{.Repo.URL}})
 {{end}}
 </details>

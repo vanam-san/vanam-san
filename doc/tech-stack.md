@@ -31,6 +31,7 @@ Only `muesli/readme-scribe` is pinned to a commit SHA; the other actions use maj
 
 | Service | Used for |
 | --- | --- |
-| `img.shields.io` | Link, stack, and public-repository badges |
-| `api.github.com` | Public repository count read by the shields.io dynamic badge |
+| `img.shields.io` | Link, stack, public-repository, gist, followers, and website-status badges |
+| `api.github.com` | Public repository and gist counts read by the shields.io dynamic badges (unauthenticated) |
 | `vanam.dev/rss.xml` | Blog post feed |
+| `vanam.dev` | Checked by the shields.io website-status badge |
