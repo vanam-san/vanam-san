@@ -42,7 +42,7 @@ Got something interesting, or an infrastructure problem worth untangling? [Reach
 ![Typst](https://img.shields.io/badge/Typst-203149?style=flat-square&logo=typst&logoColor=6ee7b7)
 ![Astro](https://img.shields.io/badge/Astro-203149?style=flat-square&logo=astro&logoColor=6ee7b7)
 
-- [vanam-san/cuneva](https://github.com/vanam-san/cuneva)
+- [vanam-san/cuneva](https://github.com/vanam-san/cuneva) — Personal finance android application built with Tauri 2 and Vue
 - [vanam-san/tauri-vue-starter](https://github.com/vanam-san/tauri-vue-starter) — Application starter repo using Tauri v2, Vue.js and Shade UI
 - [vanam-san/fittrack](https://github.com/vanam-san/fittrack) — Desktop fitness tracker app build on wails, go, vue.
 - [vanam-san/wails-template-vue-tailwind](https://github.com/vanam-san/wails-template-vue-tailwind) — Wails template based on Vue, Tailwind, Shade UI
@@ -69,9 +69,9 @@ Got something interesting, or an infrastructure problem worth untangling? [Reach
 <details>
 <summary>Latest releases</summary>
 
+- [vanam-san/cuneva v1.2.2](https://github.com/vanam-san/cuneva/releases/tag/v1.2.2)
 - [vanam-san/vanam-erudite v2.6.0](https://github.com/vanam-san/vanam-erudite/releases/tag/v2.6.0)
 - [vanam-san/tauri-vue-starter v1.1.0](https://github.com/vanam-san/tauri-vue-starter/releases/tag/v1.1.0)
-- [vanam-san/resume-bragdoc-template v1.9](https://github.com/vanam-san/resume-bragdoc-template/releases/tag/v1.9)
 
 </details>
 
@@ -80,6 +80,5 @@ Got something interesting, or an infrastructure problem worth untangling? [Reach
 
 - [chore(release): v1.2.2](https://github.com/vanam-san/cuneva/pull/3) on [vanam-san/cuneva](https://github.com/vanam-san/cuneva)
 - [chore(release): v1.2.1](https://github.com/vanam-san/cuneva/pull/2) on [vanam-san/cuneva](https://github.com/vanam-san/cuneva)
-- [chore(release): v1.2.0](https://github.com/vanam-san/cuneva/pull/1) on [vanam-san/cuneva](https://github.com/vanam-san/cuneva)
 
 </details>
