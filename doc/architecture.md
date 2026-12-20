@@ -8,7 +8,7 @@ flowchart LR
     tpl["templates/README.tpl"]
     readme["README.md"]
     svgs["assets/terminal.svg<br/>assets/network.svg"]
-    scribe[".github/workflows/scribe.yml<br/>every 3 h, on template push"]
+    scribe[".github/workflows/scribe.yml<br/>06:00 and 18:00 UTC, on template push"]
   end
 
   subgraph sources["Data sources"]
@@ -16,8 +16,7 @@ flowchart LR
     gql["GitHub GraphQL API<br/>recentRepos, recentReleases,<br/>recentPullRequests"]
   end
 
-  badges["shields.io badges<br/>static, GitHub REST, Actions status"]
-  typing["readme-typing-svg.demolab.com"]
+  badges["shields.io badges<br/>static, GitHub REST"]
   profile["github.com/vanam-san<br/>profile page"]
 
   tpl --> scribe
@@ -27,13 +26,11 @@ flowchart LR
   readme --> profile
   svgs --> profile
   badges -- "loaded on view" --> profile
-  typing -- "loaded on view" --> profile
 ```
 
 ## Components
 
-- **Template (`templates/README.tpl`)**: static profile copy, badges, and markscribe expressions for blog posts, recent repositories, releases, and pull requests.
-- **README workflow (`scribe.yml`)**: runs `muesli/readme-scribe` with the `SCRIBE_TOKEN` secret, writes `README.md`, and commits changes with `stefanzweifel/git-auto-commit-action`.
-- **Animations (`assets/terminal.svg`, `assets/network.svg`)**: standalone SVGs. The terminal loop uses CSS animation. The network map uses SMIL `animateMotion` for packets and CSS for status lights. Both respect `prefers-reduced-motion`.
-- **Badges**: shields.io static badges for links and stack, a dynamic JSON badge for the public repository count from the GitHub REST API, and a workflow status badge for `scribe.yml`.
-- **Typing banner**: `readme-typing-svg.demolab.com`, loaded by the viewer's browser through GitHub's image proxy.
+- **Template (`templates/README.tpl`)**: static profile copy, a contact call to action, link and stack badges, and markscribe expressions for blog posts, recent repositories, releases, and pull requests. Own repository names are shown without the `vanam-san/` prefix.
+- **README workflow (`scribe.yml`)**: runs `muesli/readme-scribe` (pinned to a commit SHA) with the `SCRIBE_TOKEN` secret, writes `README.md`, and commits changes with `stefanzweifel/git-auto-commit-action`.
+- **Animations (`assets/terminal.svg`, `assets/network.svg`)**: standalone SVGs with a 1px border. The network map sits under the bio. The terminal loop uses CSS animation. The network map uses SMIL `animateMotion` for packets and CSS for status lights. Both respect `prefers-reduced-motion`.
+- **Badges**: shields.io static badges for links and for the Ops and Builds stack rows, and a dynamic JSON badge for the public repository count from the GitHub REST API.

@@ -6,7 +6,7 @@ on:
     paths: [templates/README.tpl, .github/workflows/scribe.yml]
   workflow_dispatch:
   schedule:
-    - cron: "0 */3 * * *"
+    - cron: "0 6,18 * * *"
 
 permissions:
   contents: write
@@ -21,7 +21,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: muesli/readme-scribe@master
+      - uses: muesli/readme-scribe@d2f6ab32d6b9f5b59941fe782d6c7e6499a37fe4 # master, 2021-06-22
         env:
           GITHUB_TOKEN: ${{ secrets.SCRIBE_TOKEN }}
         with:
@@ -32,7 +32,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
-          commit_message: Update generated README
+          commit_message: "chore(readme): refresh generated content"
           commit_user_name: readme-scribe 🤖
           commit_user_email: actions@github.com
           commit_author: readme-scribe 🤖 <actions@github.com>

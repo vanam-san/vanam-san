@@ -2,65 +2,74 @@
 
 `manav@vanam.dev:~$ whoami`
 
-![Infrastructure, operations, security, and automation](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=6EE7B7&background=090E17&width=560&lines=IT+infrastructure+%26+operations;Networking%2C+security%2C+and+automation;Self-hosting+and+developer+tools)
-
 **Technical Manager — IT & Infrastructure** · Mumbai, India
 
 I lead data center, telecom, and enterprise IT operations. My work spans networking, cloud platforms, security baselines, and automation. I care about the day-to-day work that makes systems reliable: clear runbooks, capacity planning, and changes teams can reproduce.
 
 Away from production, I experiment with self-hosting and build tools I want to use.
 
-[![vanam.dev](https://img.shields.io/badge/vanam.dev-090e17?style=flat-square&logo=astro&logoColor=6ee7b7)](https://vanam.dev)
-[![Selected work](https://img.shields.io/badge/selected_work-090e17?style=flat-square&logo=github&logoColor=6ee7b7)](https://vanam.dev/projects)
-[![Blog](https://img.shields.io/badge/blog-090e17?style=flat-square&logo=rss&logoColor=6ee7b7)](https://vanam.dev/blog)
-[![Contact](https://img.shields.io/badge/contact-090e17?style=flat-square&logo=maildotru&logoColor=6ee7b7)](https://vanam.dev/contact)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-090e17?style=flat-square)](https://www.linkedin.com/in/vanam-san/)
+Got something interesting, or an infrastructure problem worth untangling? [Reach out](https://vanam.dev/contact).
+
+[![vanam.dev](https://img.shields.io/badge/vanam.dev-203149?style=flat-square)](https://vanam.dev)
+[![Selected work](https://img.shields.io/badge/selected_work-203149?style=flat-square)](https://vanam.dev/projects)
+[![Blog](https://img.shields.io/badge/blog-203149?style=flat-square)](https://vanam.dev/blog)
+[![Contact](https://img.shields.io/badge/contact-203149?style=flat-square)](https://vanam.dev/contact)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-203149?style=flat-square)](https://www.linkedin.com/in/vanam-san/)
+
+![Animated network map: packets flow from the internet through edge, firewall, and core to app, database, and lab servers](assets/network.svg)
 
 ## `~/projects`
 
-![Terminal loop showing Manav’s focus, stack, and writing](assets/terminal.svg)
+![Terminal loop showing Manav’s focus, uptime, and writing](assets/terminal.svg)
 
-![Go](https://img.shields.io/badge/Go-090e17?style=flat-square&logo=go&logoColor=6ee7b7)
-![Vue](https://img.shields.io/badge/Vue-090e17?style=flat-square&logo=vuedotjs&logoColor=6ee7b7)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-090e17?style=flat-square&logo=tailwindcss&logoColor=6ee7b7)
-![Wails](https://img.shields.io/badge/Wails-090e17?style=flat-square&logo=wails&logoColor=6ee7b7)
-![Docker](https://img.shields.io/badge/Docker-090e17?style=flat-square&logo=docker&logoColor=6ee7b7)
-![Linux](https://img.shields.io/badge/Linux-090e17?style=flat-square&logo=linux&logoColor=6ee7b7)
-![Typst](https://img.shields.io/badge/Typst-090e17?style=flat-square&logo=typst&logoColor=6ee7b7)
+**Ops**
+![Microsoft 365](https://img.shields.io/badge/Microsoft_365-203149?style=flat-square)
+![Entra ID](https://img.shields.io/badge/Entra_ID-203149?style=flat-square)
+![Intune](https://img.shields.io/badge/Intune-203149?style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-203149?style=flat-square&logo=linux&logoColor=6ee7b7)
+![Debian](https://img.shields.io/badge/Debian-203149?style=flat-square&logo=debian&logoColor=6ee7b7)
+![Docker](https://img.shields.io/badge/Docker-203149?style=flat-square&logo=docker&logoColor=6ee7b7)
+![Networking (IT/OT)](https://img.shields.io/badge/Networking_%28IT%2FOT%29-203149?style=flat-square)
+![ITIL v4](https://img.shields.io/badge/ITIL_v4-203149?style=flat-square)
 
-{{range recentRepos 4}}
-- [{{.Name}}]({{.URL}}){{with .Description}} — {{.}}{{end}}
-{{- end}}
+**Builds**
+![Go](https://img.shields.io/badge/Go-203149?style=flat-square&logo=go&logoColor=6ee7b7)
+![Wails](https://img.shields.io/badge/Wails-203149?style=flat-square&logo=wails&logoColor=6ee7b7)
+![Vue](https://img.shields.io/badge/Vue-203149?style=flat-square&logo=vuedotjs&logoColor=6ee7b7)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-203149?style=flat-square&logo=tailwindcss&logoColor=6ee7b7)
+![TypeScript](https://img.shields.io/badge/TypeScript-203149?style=flat-square&logo=typescript&logoColor=6ee7b7)
+![SQLite](https://img.shields.io/badge/SQLite-203149?style=flat-square&logo=sqlite&logoColor=6ee7b7)
+![Typst](https://img.shields.io/badge/Typst-203149?style=flat-square&logo=typst&logoColor=6ee7b7)
+![Astro](https://img.shields.io/badge/Astro-203149?style=flat-square&logo=astro&logoColor=6ee7b7)
 
+{{range recentRepos 4 -}}
+- [{{slice .Name 10}}]({{.URL}}){{with .Description}} — {{.}}{{end}}
+{{end}}
 ## `~/writing`
 
 **Technē Musings** covers infrastructure ownership, reliability, and lessons from working in IT.
 
-{{range rss "https://vanam.dev/rss.xml" 5}}
+{{range rss "https://vanam.dev/rss.xml" 5 -}}
 - [{{.Title}}]({{.URL}})
-{{- end}}
+{{end}}
+[All posts →](https://vanam.dev/blog) · [RSS](https://vanam.dev/rss.xml)
 
-## `~/github`
+## `~/activity`
 
-![Animated network map: packets flow from the internet through edge, firewall, and core to app, database, and lab servers](assets/network.svg)
-
-[![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fvanam-san&query=%24.public_repos&style=flat-square&logo=github&logoColor=6ee7b7&label=public%20repos&labelColor=090e17&color=203149)](https://github.com/vanam-san?tab=repositories)
-[![README auto-update status](https://img.shields.io/github/actions/workflow/status/vanam-san/vanam-san/scribe.yml?branch=master&style=flat-square&logo=githubactions&logoColor=6ee7b7&label=auto-update&labelColor=090e17)](https://github.com/vanam-san/vanam-san/actions/workflows/scribe.yml)
+[![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fvanam-san&query=%24.public_repos&style=flat-square&logo=github&logoColor=6ee7b7&label=public%20repos&labelColor=203149&color=2a4060)](https://github.com/vanam-san?tab=repositories)
 
 <details>
 <summary>Latest releases</summary>
 
 {{range recentReleases 3 -}}
-- [{{.Name}} {{.LastRelease.TagName}}]({{.LastRelease.URL}})
-{{end -}}
-
+- [{{$n := .Name}}{{if gt (len .Name) 10}}{{if eq (slice .Name 0 10) "vanam-san/"}}{{$n = slice .Name 10}}{{end}}{{end}}{{$n}} {{.LastRelease.TagName}}]({{.LastRelease.URL}})
+{{end}}
 </details>
 
 <details>
 <summary>Recent pull requests</summary>
 
 {{range recentPullRequests 3 -}}
-- [{{.Title}}]({{.URL}}) on [{{.Repo.Name}}]({{.Repo.URL}})
-{{end -}}
-
+- [{{.Title}}]({{.URL}}) on [{{$n := .Repo.Name}}{{if gt (len .Repo.Name) 10}}{{if eq (slice .Repo.Name 0 10) "vanam-san/"}}{{$n = slice .Repo.Name 10}}{{end}}{{end}}{{$n}}]({{.Repo.URL}})
+{{end}}
 </details>

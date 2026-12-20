@@ -21,7 +21,7 @@
     <path id="to-lab" d="M86 85 H460 C485 85 485 135 505 135"/>
     <path id="from-db" d="M505 85 H86"/>
   </defs>
-  <rect width="620" height="170" rx="10" fill="#090e17"/>
+  <rect x="0.5" y="0.5" width="619" height="169" rx="10" fill="#090e17" stroke="#203149"/>
 
   <path class="link" d="M86 85 H140"/>
   <path class="link" d="M220 85 H260"/>
