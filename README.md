@@ -69,7 +69,7 @@ Got something interesting, or an infrastructure problem worth untangling? [Reach
 <details>
 <summary>Latest releases</summary>
 
-- [vanam-san/cuneva v1.4.0](https://github.com/vanam-san/cuneva/releases/tag/v1.4.0)
+- [vanam-san/cuneva v1.5.0](https://github.com/vanam-san/cuneva/releases/tag/v1.5.0)
 - [vanam-san/vanam-erudite v2.6.0](https://github.com/vanam-san/vanam-erudite/releases/tag/v2.6.0)
 - [vanam-san/tauri-vue-starter v1.1.0](https://github.com/vanam-san/tauri-vue-starter/releases/tag/v1.1.0)
 
@@ -78,8 +78,8 @@ Got something interesting, or an infrastructure problem worth untangling? [Reach
 <details>
 <summary>Recent pull requests</summary>
 
+- [chore(release): v1.5.0](https://github.com/vanam-san/cuneva/pull/12) on [vanam-san/cuneva](https://github.com/vanam-san/cuneva)
+- [feat(ui): open payee suggestions and drop-downs as in-app scrollable lists](https://github.com/vanam-san/cuneva/pull/11) on [vanam-san/cuneva](https://github.com/vanam-san/cuneva)
 - [chore(release): v1.4.0](https://github.com/vanam-san/cuneva/pull/10) on [vanam-san/cuneva](https://github.com/vanam-san/cuneva)
-- [feat(access): make the admin password optional](https://github.com/vanam-san/cuneva/pull/9) on [vanam-san/cuneva](https://github.com/vanam-san/cuneva)
-- [chore(release): v1.3.0](https://github.com/vanam-san/cuneva/pull/8) on [vanam-san/cuneva](https://github.com/vanam-san/cuneva)
 
 </details>
