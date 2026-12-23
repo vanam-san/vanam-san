@@ -42,10 +42,10 @@ Got something interesting, or an infrastructure problem worth untangling? [Reach
 ![Typst](https://img.shields.io/badge/Typst-203149?style=flat-square&logo=typst&logoColor=6ee7b7)
 ![Astro](https://img.shields.io/badge/Astro-203149?style=flat-square&logo=astro&logoColor=6ee7b7)
 
+- [vanam-san/fitvora](https://github.com/vanam-san/fitvora) — Fitness app for Android based on Tauri v2, Vue.
 - [vanam-san/cuneva](https://github.com/vanam-san/cuneva) — Personal finance android application built with Tauri 2 and Vue
 - [vanam-san/tauri-vue-starter](https://github.com/vanam-san/tauri-vue-starter) — Application starter repo using Tauri v2, Vue.js and Shade UI
 - [vanam-san/fittrack](https://github.com/vanam-san/fittrack) — Desktop fitness tracker app build on wails, go, vue.
-- [vanam-san/wails-template-vue-tailwind](https://github.com/vanam-san/wails-template-vue-tailwind) — Wails template based on Vue, Tailwind, Shade UI
 
 ## `~/writing`
 
@@ -69,17 +69,17 @@ Got something interesting, or an infrastructure problem worth untangling? [Reach
 <details>
 <summary>Latest releases</summary>
 
+- [vanam-san/fitvora v1.0.0](https://github.com/vanam-san/fitvora/releases/tag/v1.0.0)
 - [vanam-san/cuneva v1.5.0](https://github.com/vanam-san/cuneva/releases/tag/v1.5.0)
 - [vanam-san/vanam-erudite v2.6.0](https://github.com/vanam-san/vanam-erudite/releases/tag/v2.6.0)
-- [vanam-san/tauri-vue-starter v1.1.0](https://github.com/vanam-san/tauri-vue-starter/releases/tag/v1.1.0)
 
 </details>
 
 <details>
 <summary>Recent pull requests</summary>
 
+- [feat(ui): redesign the site with the Panels design](https://github.com/vanam-san/vanam-erudite/pull/50) on [vanam-san/vanam-erudite](https://github.com/vanam-san/vanam-erudite)
+- [chore(release): v1.0.0](https://github.com/vanam-san/fitvora/pull/1) on [vanam-san/fitvora](https://github.com/vanam-san/fitvora)
 - [chore(release): v1.5.0](https://github.com/vanam-san/cuneva/pull/12) on [vanam-san/cuneva](https://github.com/vanam-san/cuneva)
-- [feat(ui): open payee suggestions and drop-downs as in-app scrollable lists](https://github.com/vanam-san/cuneva/pull/11) on [vanam-san/cuneva](https://github.com/vanam-san/cuneva)
-- [chore(release): v1.4.0](https://github.com/vanam-san/cuneva/pull/10) on [vanam-san/cuneva](https://github.com/vanam-san/cuneva)
 
 </details>
