@@ -69,8 +69,8 @@ Got something interesting, or an infrastructure problem worth untangling? [Reach
 <details>
 <summary>Latest releases</summary>
 
-- [vanam-san/fitvora v1.0.0](https://github.com/vanam-san/fitvora/releases/tag/v1.0.0)
-- [vanam-san/cuneva v1.5.0](https://github.com/vanam-san/cuneva/releases/tag/v1.5.0)
+- [vanam-san/fitvora v1.1.0](https://github.com/vanam-san/fitvora/releases/tag/v1.1.0)
+- [vanam-san/cuneva v1.6.0](https://github.com/vanam-san/cuneva/releases/tag/v1.6.0)
 - [vanam-san/vanam-erudite v2.6.0](https://github.com/vanam-san/vanam-erudite/releases/tag/v2.6.0)
 
 </details>
@@ -78,8 +78,8 @@ Got something interesting, or an infrastructure problem worth untangling? [Reach
 <details>
 <summary>Recent pull requests</summary>
 
+- [chore(release): v1.6.0](https://github.com/vanam-san/cuneva/pull/13) on [vanam-san/cuneva](https://github.com/vanam-san/cuneva)
 - [feat(ui): redesign the site with the Panels design](https://github.com/vanam-san/vanam-erudite/pull/50) on [vanam-san/vanam-erudite](https://github.com/vanam-san/vanam-erudite)
 - [chore(release): v1.0.0](https://github.com/vanam-san/fitvora/pull/1) on [vanam-san/fitvora](https://github.com/vanam-san/fitvora)
-- [chore(release): v1.5.0](https://github.com/vanam-san/cuneva/pull/12) on [vanam-san/cuneva](https://github.com/vanam-san/cuneva)
 
 </details>
