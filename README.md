@@ -69,17 +69,17 @@ Got something interesting, or an infrastructure problem worth untangling? [Reach
 <details>
 <summary>Latest releases</summary>
 
+- [vanam-san/cuneva v1.7.0](https://github.com/vanam-san/cuneva/releases/tag/v1.7.0)
+- [vanam-san/fitvora v1.1.1](https://github.com/vanam-san/fitvora/releases/tag/v1.1.1)
 - [vanam-san/tracivra v1.0.0](https://github.com/vanam-san/tracivra/releases/tag/v1.0.0)
-- [vanam-san/sysvira v1.0.0](https://github.com/vanam-san/sysvira/releases/tag/v1.0.0)
-- [vanam-san/tauri-vue-starter v1.2.0](https://github.com/vanam-san/tauri-vue-starter/releases/tag/v1.2.0)
 
 </details>
 
 <details>
 <summary>Recent pull requests</summary>
 
-- [perf(ui): speed up the 3D model loops](https://github.com/vanam-san/vanam-erudite/pull/51) on [vanam-san/vanam-erudite](https://github.com/vanam-san/vanam-erudite)
-- [chore(release): v1.2.0](https://github.com/vanam-san/tauri-vue-starter/pull/16) on [vanam-san/tauri-vue-starter](https://github.com/vanam-san/tauri-vue-starter)
-- [chore(release): v1.6.0](https://github.com/vanam-san/cuneva/pull/13) on [vanam-san/cuneva](https://github.com/vanam-san/cuneva)
+- [chore: add CODEOWNERS](https://github.com/vanam-san/vanam-erudite/pull/52) on [vanam-san/vanam-erudite](https://github.com/vanam-san/vanam-erudite)
+- [fix(ci): run code owners update on push](https://github.com/vanam-san/wails-template-vue-tailwind/pull/5) on [vanam-san/wails-template-vue-tailwind](https://github.com/vanam-san/wails-template-vue-tailwind)
+- [feat(docs): add Starlight documentation site](https://github.com/vanam-san/wails-template-vue-tailwind/pull/4) on [vanam-san/wails-template-vue-tailwind](https://github.com/vanam-san/wails-template-vue-tailwind)
 
 </details>
