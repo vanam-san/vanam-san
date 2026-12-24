@@ -42,10 +42,10 @@ Got something interesting, or an infrastructure problem worth untangling? [Reach
 ![Typst](https://img.shields.io/badge/Typst-203149?style=flat-square&logo=typst&logoColor=6ee7b7)
 ![Astro](https://img.shields.io/badge/Astro-203149?style=flat-square&logo=astro&logoColor=6ee7b7)
 
-- [vanam-san/fitvora](https://github.com/vanam-san/fitvora) — Fitness app for Android based on Tauri v2, Vue.
-- [vanam-san/cuneva](https://github.com/vanam-san/cuneva) — Personal finance android application built with Tauri 2 and Vue
-- [vanam-san/tauri-vue-starter](https://github.com/vanam-san/tauri-vue-starter) — Application starter repo using Tauri v2, Vue.js and Shade UI
-- [vanam-san/fittrack](https://github.com/vanam-san/fittrack) — Desktop fitness tracker app build on wails, go, vue.
+- [vanam-san/tracivra](https://github.com/vanam-san/tracivra) — Look up, compare, and test a domain or IP address. Desktop app and CLI for Windows and Linux: DNS, RDAP, ping, route, and domain health.
+- [vanam-san/sysvira](https://github.com/vanam-san/sysvira) — Local, read-only system monitor for Windows and Linux: processes, disk space, network and a timeline of events.
+- [vanam-san/fitvora](https://github.com/vanam-san/fitvora) — Offline workout, nutrition, step and body tracker for Android phones and tablets. No account, no sync. Built with Tauri 2, Rust and Vue 3.
+- [vanam-san/cuneva](https://github.com/vanam-san/cuneva) — Private, offline expense tracker and budget app for Android phones and tablets. No account, no ads, no tracking. Built with Tauri 2, Vue 3 and Rust.
 
 ## `~/writing`
 
@@ -69,17 +69,17 @@ Got something interesting, or an infrastructure problem worth untangling? [Reach
 <details>
 <summary>Latest releases</summary>
 
-- [vanam-san/fitvora v1.1.0](https://github.com/vanam-san/fitvora/releases/tag/v1.1.0)
-- [vanam-san/cuneva v1.6.0](https://github.com/vanam-san/cuneva/releases/tag/v1.6.0)
-- [vanam-san/vanam-erudite v2.6.0](https://github.com/vanam-san/vanam-erudite/releases/tag/v2.6.0)
+- [vanam-san/tracivra v1.0.0](https://github.com/vanam-san/tracivra/releases/tag/v1.0.0)
+- [vanam-san/sysvira v1.0.0](https://github.com/vanam-san/sysvira/releases/tag/v1.0.0)
+- [vanam-san/tauri-vue-starter v1.2.0](https://github.com/vanam-san/tauri-vue-starter/releases/tag/v1.2.0)
 
 </details>
 
 <details>
 <summary>Recent pull requests</summary>
 
+- [perf(ui): speed up the 3D model loops](https://github.com/vanam-san/vanam-erudite/pull/51) on [vanam-san/vanam-erudite](https://github.com/vanam-san/vanam-erudite)
+- [chore(release): v1.2.0](https://github.com/vanam-san/tauri-vue-starter/pull/16) on [vanam-san/tauri-vue-starter](https://github.com/vanam-san/tauri-vue-starter)
 - [chore(release): v1.6.0](https://github.com/vanam-san/cuneva/pull/13) on [vanam-san/cuneva](https://github.com/vanam-san/cuneva)
-- [feat(ui): redesign the site with the Panels design](https://github.com/vanam-san/vanam-erudite/pull/50) on [vanam-san/vanam-erudite](https://github.com/vanam-san/vanam-erudite)
-- [chore(release): v1.0.0](https://github.com/vanam-san/fitvora/pull/1) on [vanam-san/fitvora](https://github.com/vanam-san/fitvora)
 
 </details>
