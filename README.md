@@ -51,11 +51,11 @@ Got something interesting, or an infrastructure problem worth untangling? [Reach
 
 **Technē Musings** covers infrastructure ownership, reliability, and lessons from working in IT.
 
-- [The Hidden Cost of Infrastructure Nobody Owns](https://vanam.dev/blog/hidden-cost-unowned-infrastructure/)
-- [Your Career: A Resume and Brag Doc in Typst](https://vanam.dev/blog/resume-bragdoc-template/)
-- [How to Benchmark a VPS Properly](https://vanam.dev/blog/benchmarking-vps-properly/)
-- [From In-Person to AI: Lessons in Interviewing](https://vanam.dev/blog/lessons-in-interviewing/)
-- [99.95% Uptime: What That Actually Means in Minutes of Downtime](https://vanam.dev/blog/uptime-99-95-minutes/)
+- [Building a Useful Incident Postmortem Without Blaming People](https://vanam.dev/writing/blameless-incident-postmortem/)
+- [M365 Business Premium Security Rollout](https://vanam.dev/writing/m365-security-rollout/)
+- [The Hidden Cost of Infrastructure Nobody Owns](https://vanam.dev/writing/hidden-cost-unowned-infrastructure/)
+- [Your Career: A Resume and Brag Doc in Typst](https://vanam.dev/writing/resume-bragdoc-template/)
+- [How to Benchmark a VPS Properly](https://vanam.dev/writing/benchmarking-vps-properly/)
 
 [All posts →](https://vanam.dev/blog) · [RSS](https://vanam.dev/rss.xml)
 
@@ -69,8 +69,8 @@ Got something interesting, or an infrastructure problem worth untangling? [Reach
 <details>
 <summary>Latest releases</summary>
 
-- [vanam-san/cuneva v1.7.0](https://github.com/vanam-san/cuneva/releases/tag/v1.7.0)
-- [vanam-san/fitvora v1.1.1](https://github.com/vanam-san/fitvora/releases/tag/v1.1.1)
+- [vanam-san/fitvora v1.1.2](https://github.com/vanam-san/fitvora/releases/tag/v1.1.2)
+- [vanam-san/cuneva v1.8.0](https://github.com/vanam-san/cuneva/releases/tag/v1.8.0)
 - [vanam-san/tracivra v1.0.0](https://github.com/vanam-san/tracivra/releases/tag/v1.0.0)
 
 </details>
@@ -78,8 +78,8 @@ Got something interesting, or an infrastructure problem worth untangling? [Reach
 <details>
 <summary>Recent pull requests</summary>
 
-- [chore: add CODEOWNERS](https://github.com/vanam-san/vanam-erudite/pull/52) on [vanam-san/vanam-erudite](https://github.com/vanam-san/vanam-erudite)
-- [fix(ci): run code owners update on push](https://github.com/vanam-san/wails-template-vue-tailwind/pull/5) on [vanam-san/wails-template-vue-tailwind](https://github.com/vanam-san/wails-template-vue-tailwind)
-- [feat(docs): add Starlight documentation site](https://github.com/vanam-san/wails-template-vue-tailwind/pull/4) on [vanam-san/wails-template-vue-tailwind](https://github.com/vanam-san/wails-template-vue-tailwind)
+- [fix: repair search and make the template safer to reuse](https://github.com/vanam-san/vanam-erudite/pull/53) on [vanam-san/vanam-erudite](https://github.com/vanam-san/vanam-erudite)
+- [chore(release): v1.1.2](https://github.com/vanam-san/fitvora/pull/7) on [vanam-san/fitvora](https://github.com/vanam-san/fitvora)
+- [ci: stop hanging package downloads and check the current APK](https://github.com/vanam-san/fitvora/pull/6) on [vanam-san/fitvora](https://github.com/vanam-san/fitvora)
 
 </details>
