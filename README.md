@@ -42,7 +42,7 @@ Got something interesting, or an infrastructure problem worth untangling? [Reach
 ![Typst](https://img.shields.io/badge/Typst-203149?style=flat-square&logo=typst&logoColor=6ee7b7)
 ![Astro](https://img.shields.io/badge/Astro-203149?style=flat-square&logo=astro&logoColor=6ee7b7)
 
-- [vanam-san/openpst](https://github.com/vanam-san/openpst)
+- [vanam-san/openpst](https://github.com/vanam-san/openpst) — Search and read Outlook PST and OST files on Windows 11, without Outlook. Offline, read-only and open source.
 - [vanam-san/tracivra](https://github.com/vanam-san/tracivra) — Look up, compare, and test a domain or IP address. Desktop app and CLI for Windows and Linux: DNS, RDAP, ping, route, and domain health.
 - [vanam-san/sysvira](https://github.com/vanam-san/sysvira) — Local, read-only system monitor for Windows and Linux: processes, disk space, network and a timeline of events.
 - [vanam-san/fitvora](https://github.com/vanam-san/fitvora) — Offline workout, nutrition, step and body tracker for Android phones and tablets. No account, no sync. Built with Tauri 2, Rust and Vue 3.
@@ -69,17 +69,17 @@ Got something interesting, or an infrastructure problem worth untangling? [Reach
 <details>
 <summary>Latest releases</summary>
 
+- [vanam-san/cuneva v1.9.0](https://github.com/vanam-san/cuneva/releases/tag/v1.9.0)
+- [vanam-san/fitvora v1.2.0](https://github.com/vanam-san/fitvora/releases/tag/v1.2.0)
 - [vanam-san/openpst v1.0.0](https://github.com/vanam-san/openpst/releases/tag/v1.0.0)
-- [vanam-san/tracivra v1.1.0](https://github.com/vanam-san/tracivra/releases/tag/v1.1.0)
-- [vanam-san/fitvora v1.1.2](https://github.com/vanam-san/fitvora/releases/tag/v1.1.2)
 
 </details>
 
 <details>
 <summary>Recent pull requests</summary>
 
-- [feat(web): add a live demo that runs in the browser](https://github.com/vanam-san/sysvira/pull/7) on [vanam-san/sysvira](https://github.com/vanam-san/sysvira)
-- [fix: repair search and make the template safer to reuse](https://github.com/vanam-san/vanam-erudite/pull/53) on [vanam-san/vanam-erudite](https://github.com/vanam-san/vanam-erudite)
-- [chore(release): v1.1.2](https://github.com/vanam-san/fitvora/pull/7) on [vanam-san/fitvora](https://github.com/vanam-san/fitvora)
+- [chore(release): v1.9.0](https://github.com/vanam-san/cuneva/pull/18) on [vanam-san/cuneva](https://github.com/vanam-san/cuneva)
+- [chore(release): v1.2.0](https://github.com/vanam-san/fitvora/pull/9) on [vanam-san/fitvora](https://github.com/vanam-san/fitvora)
+- [feat(settings): choose the default account for new transactions](https://github.com/vanam-san/cuneva/pull/17) on [vanam-san/cuneva](https://github.com/vanam-san/cuneva)
 
 </details>
