@@ -42,10 +42,10 @@ Got something interesting, or an infrastructure problem worth untangling? [Reach
 ![Typst](https://img.shields.io/badge/Typst-203149?style=flat-square&logo=typst&logoColor=6ee7b7)
 ![Astro](https://img.shields.io/badge/Astro-203149?style=flat-square&logo=astro&logoColor=6ee7b7)
 
+- [vanam-san/openpst](https://github.com/vanam-san/openpst)
 - [vanam-san/tracivra](https://github.com/vanam-san/tracivra) — Look up, compare, and test a domain or IP address. Desktop app and CLI for Windows and Linux: DNS, RDAP, ping, route, and domain health.
 - [vanam-san/sysvira](https://github.com/vanam-san/sysvira) — Local, read-only system monitor for Windows and Linux: processes, disk space, network and a timeline of events.
 - [vanam-san/fitvora](https://github.com/vanam-san/fitvora) — Offline workout, nutrition, step and body tracker for Android phones and tablets. No account, no sync. Built with Tauri 2, Rust and Vue 3.
-- [vanam-san/cuneva](https://github.com/vanam-san/cuneva) — Private, offline expense tracker and budget app for Android phones and tablets. No account, no ads, no tracking. Built with Tauri 2, Vue 3 and Rust.
 
 ## `~/writing`
 
@@ -69,17 +69,17 @@ Got something interesting, or an infrastructure problem worth untangling? [Reach
 <details>
 <summary>Latest releases</summary>
 
+- [vanam-san/openpst v1.0.0](https://github.com/vanam-san/openpst/releases/tag/v1.0.0)
+- [vanam-san/tracivra v1.1.0](https://github.com/vanam-san/tracivra/releases/tag/v1.1.0)
 - [vanam-san/fitvora v1.1.2](https://github.com/vanam-san/fitvora/releases/tag/v1.1.2)
-- [vanam-san/cuneva v1.8.0](https://github.com/vanam-san/cuneva/releases/tag/v1.8.0)
-- [vanam-san/tracivra v1.0.0](https://github.com/vanam-san/tracivra/releases/tag/v1.0.0)
 
 </details>
 
 <details>
 <summary>Recent pull requests</summary>
 
+- [feat(web): add a live demo that runs in the browser](https://github.com/vanam-san/sysvira/pull/7) on [vanam-san/sysvira](https://github.com/vanam-san/sysvira)
 - [fix: repair search and make the template safer to reuse](https://github.com/vanam-san/vanam-erudite/pull/53) on [vanam-san/vanam-erudite](https://github.com/vanam-san/vanam-erudite)
 - [chore(release): v1.1.2](https://github.com/vanam-san/fitvora/pull/7) on [vanam-san/fitvora](https://github.com/vanam-san/fitvora)
-- [ci: stop hanging package downloads and check the current APK](https://github.com/vanam-san/fitvora/pull/6) on [vanam-san/fitvora](https://github.com/vanam-san/fitvora)
 
 </details>
