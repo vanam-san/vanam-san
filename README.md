@@ -69,17 +69,17 @@ Got something interesting, or an infrastructure problem worth untangling? [Reach
 <details>
 <summary>Latest releases</summary>
 
+- [vanam-san/sysvira v2.0.0](https://github.com/vanam-san/sysvira/releases/tag/v2.0.0)
+- [vanam-san/openpst v1.1.1](https://github.com/vanam-san/openpst/releases/tag/v1.1.1)
 - [vanam-san/cuneva v1.9.0](https://github.com/vanam-san/cuneva/releases/tag/v1.9.0)
-- [vanam-san/fitvora v1.2.0](https://github.com/vanam-san/fitvora/releases/tag/v1.2.0)
-- [vanam-san/openpst v1.0.0](https://github.com/vanam-san/openpst/releases/tag/v1.0.0)
 
 </details>
 
 <details>
 <summary>Recent pull requests</summary>
 
+- [feat: add guardian agents and project records](https://github.com/vanam-san/agents.md/pull/3) on [vanam-san/agents.md](https://github.com/vanam-san/agents.md)
 - [chore(release): v1.9.0](https://github.com/vanam-san/cuneva/pull/18) on [vanam-san/cuneva](https://github.com/vanam-san/cuneva)
 - [chore(release): v1.2.0](https://github.com/vanam-san/fitvora/pull/9) on [vanam-san/fitvora](https://github.com/vanam-san/fitvora)
-- [feat(settings): choose the default account for new transactions](https://github.com/vanam-san/cuneva/pull/17) on [vanam-san/cuneva](https://github.com/vanam-san/cuneva)
 
 </details>
