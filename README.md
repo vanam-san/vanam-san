@@ -78,8 +78,8 @@ Got something interesting, or an infrastructure problem worth untangling? [Reach
 <details>
 <summary>Recent pull requests</summary>
 
+- [fix: hide the folder picker on Android and lock down dev servers](https://github.com/vanam-san/tauri-vue-starter/pull/18) on [vanam-san/tauri-vue-starter](https://github.com/vanam-san/tauri-vue-starter)
+- [feat: make guardians temporary-only reviewers](https://github.com/vanam-san/agents.md/pull/4) on [vanam-san/agents.md](https://github.com/vanam-san/agents.md)
 - [feat: add guardian agents and project records](https://github.com/vanam-san/agents.md/pull/3) on [vanam-san/agents.md](https://github.com/vanam-san/agents.md)
-- [chore(release): v1.9.0](https://github.com/vanam-san/cuneva/pull/18) on [vanam-san/cuneva](https://github.com/vanam-san/cuneva)
-- [chore(release): v1.2.0](https://github.com/vanam-san/fitvora/pull/9) on [vanam-san/fitvora](https://github.com/vanam-san/fitvora)
 
 </details>
