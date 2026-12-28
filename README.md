@@ -69,17 +69,17 @@ Got something interesting, or an infrastructure problem worth untangling? [Reach
 <details>
 <summary>Latest releases</summary>
 
+- [vanam-san/fitvora v1.3.0](https://github.com/vanam-san/fitvora/releases/tag/v1.3.0)
+- [vanam-san/openpst v1.2.0](https://github.com/vanam-san/openpst/releases/tag/v1.2.0)
 - [vanam-san/sysvira v2.0.0](https://github.com/vanam-san/sysvira/releases/tag/v2.0.0)
-- [vanam-san/openpst v1.1.1](https://github.com/vanam-san/openpst/releases/tag/v1.1.1)
-- [vanam-san/cuneva v1.9.0](https://github.com/vanam-san/cuneva/releases/tag/v1.9.0)
 
 </details>
 
 <details>
 <summary>Recent pull requests</summary>
 
+- [chore(release): v1.3.0](https://github.com/vanam-san/fitvora/pull/10) on [vanam-san/fitvora](https://github.com/vanam-san/fitvora)
+- [feat: keep the index with the app and delete it on uninstall](https://github.com/vanam-san/openpst/pull/1) on [vanam-san/openpst](https://github.com/vanam-san/openpst)
 - [fix: hide the folder picker on Android and lock down dev servers](https://github.com/vanam-san/tauri-vue-starter/pull/18) on [vanam-san/tauri-vue-starter](https://github.com/vanam-san/tauri-vue-starter)
-- [feat: make guardians temporary-only reviewers](https://github.com/vanam-san/agents.md/pull/4) on [vanam-san/agents.md](https://github.com/vanam-san/agents.md)
-- [feat: add guardian agents and project records](https://github.com/vanam-san/agents.md/pull/3) on [vanam-san/agents.md](https://github.com/vanam-san/agents.md)
 
 </details>
