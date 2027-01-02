@@ -71,15 +71,15 @@ Got something interesting, or an infrastructure problem worth untangling? [Reach
 
 - [vanam-san/fitvora v1.3.0](https://github.com/vanam-san/fitvora/releases/tag/v1.3.0)
 - [vanam-san/openpst v1.2.0](https://github.com/vanam-san/openpst/releases/tag/v1.2.0)
-- [vanam-san/sysvira v2.0.0](https://github.com/vanam-san/sysvira/releases/tag/v2.0.0)
+- [vanam-san/cuneva v1.9.0](https://github.com/vanam-san/cuneva/releases/tag/v1.9.0)
 
 </details>
 
 <details>
 <summary>Recent pull requests</summary>
 
-- [chore(release): v1.3.0](https://github.com/vanam-san/fitvora/pull/10) on [vanam-san/fitvora](https://github.com/vanam-san/fitvora)
-- [feat: keep the index with the app and delete it on uninstall](https://github.com/vanam-san/openpst/pull/1) on [vanam-san/openpst](https://github.com/vanam-san/openpst)
-- [fix: hide the folder picker on Android and lock down dev servers](https://github.com/vanam-san/tauri-vue-starter/pull/18) on [vanam-san/tauri-vue-starter](https://github.com/vanam-san/tauri-vue-starter)
+- [feat(desktop): release Cuneva for Windows and Linux](https://github.com/vanam-san/cuneva/pull/19) on [vanam-san/cuneva](https://github.com/vanam-san/cuneva)
+- [fix: save history on exit and report denied drives](https://github.com/vanam-san/sysvira/pull/14) on [vanam-san/sysvira](https://github.com/vanam-san/sysvira)
+- [fix(ui): keep status bar icons and card names readable, and warn before a restore](https://github.com/vanam-san/fitvora/pull/11) on [vanam-san/fitvora](https://github.com/vanam-san/fitvora)
 
 </details>
